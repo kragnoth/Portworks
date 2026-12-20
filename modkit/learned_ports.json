@@ -1,0 +1,3318 @@
+{
+ "classes": {
+  "com.mojang.blaze3d.platform.GlStateManager.DestFactor": {
+   "com.mojang.blaze3d.platform.DestFactor": 1
+  },
+  "com.mojang.blaze3d.platform.GlStateManager.SourceFactor": {
+   "com.mojang.blaze3d.platform.SourceFactor": 1
+  },
+  "net.minecraft.Util": {
+   "net.minecraft.util.Util": 76
+  },
+  "net.minecraft.advancements.critereon.*": {
+   "net.minecraft.advancements.criterion.*": 1
+  },
+  "net.minecraft.advancements.critereon.ContextAwarePredicate": {
+   "net.minecraft.advancements.criterion.ContextAwarePredicate": 14
+  },
+  "net.minecraft.advancements.critereon.EntityPredicate": {
+   "net.minecraft.advancements.criterion.EntityPredicate": 15
+  },
+  "net.minecraft.advancements.critereon.EntityTypePredicate": {
+   "net.minecraft.advancements.criterion.EntityTypePredicate": 1
+  },
+  "net.minecraft.advancements.critereon.ImpossibleTrigger": {
+   "net.minecraft.advancements.criterion.ImpossibleTrigger": 1
+  },
+  "net.minecraft.advancements.critereon.ItemPredicate": {
+   "net.minecraft.advancements.criterion.ItemPredicate": 1
+  },
+  "net.minecraft.advancements.critereon.MinMaxBounds": {
+   "net.minecraft.advancements.criterion.MinMaxBounds": 1
+  },
+  "net.minecraft.advancements.critereon.PlayerTrigger": {
+   "net.minecraft.advancements.criterion.PlayerTrigger": 3
+  },
+  "net.minecraft.advancements.critereon.RecipeUnlockedTrigger": {
+   "net.minecraft.advancements.criterion.RecipeUnlockedTrigger": 2
+  },
+  "net.minecraft.advancements.critereon.SimpleCriterionTrigger": {
+   "net.minecraft.advancements.criterion.SimpleCriterionTrigger": 14
+  },
+  "net.minecraft.advancements.critereon.SlimePredicate": {
+   "net.minecraft.advancements.criterion.SlimePredicate": 1
+  },
+  "net.minecraft.advancements.critereon.StatePropertiesPredicate": {
+   "net.minecraft.advancements.criterion.StatePropertiesPredicate": 2
+  },
+  "net.minecraft.client.model.ArmorStandModel": {
+   "net.minecraft.client.model.object.armorstand.ArmorStandModel": 1
+  },
+  "net.minecraft.client.model.DrownedModel": {
+   "net.minecraft.client.model.monster.zombie.DrownedModel": 2
+  },
+  "net.minecraft.client.model.EndermanModel": {
+   "net.minecraft.client.model.monster.enderman.EndermanModel": 1
+  },
+  "net.minecraft.client.model.PlayerModel": {
+   "net.minecraft.client.model.player.PlayerModel": 2
+  },
+  "net.minecraft.client.model.ShieldModel": {
+   "net.minecraft.client.model.object.equipment.ShieldModel": 1
+  },
+  "net.minecraft.client.model.SilverfishModel": {
+   "net.minecraft.client.model.monster.silverfish.SilverfishModel": 1
+  },
+  "net.minecraft.client.model.SlimeModel": {
+   "net.minecraft.client.model.monster.slime.SlimeModel": 1
+  },
+  "net.minecraft.client.model.SpiderModel": {
+   "net.minecraft.client.model.monster.spider.SpiderModel": 1
+  },
+  "net.minecraft.client.model.VexModel": {
+   "net.minecraft.client.model.monster.vex.VexModel": 1
+  },
+  "net.minecraft.client.model.ZombieModel": {
+   "net.minecraft.client.model.monster.zombie.ZombieModel": 3
+  },
+  "net.minecraft.client.renderer.RenderType": {
+   "net.minecraft.client.renderer.rendertype.RenderType": 73
+  },
+  "net.minecraft.client.renderer.block.model.BakedQuad": {
+   "net.minecraft.client.resources.model.geometry.BakedQuad": 25
+  },
+  "net.minecraft.client.renderer.block.model.FaceBakery": {
+   "net.minecraft.client.resources.model.cuboid.FaceBakery": 2
+  },
+  "net.minecraft.client.renderer.block.model.ItemTransform": {
+   "net.minecraft.client.resources.model.cuboid.ItemTransform": 3
+  },
+  "net.minecraft.client.renderer.block.model.ItemTransforms": {
+   "net.minecraft.client.resources.model.cuboid.ItemTransforms": 1
+  },
+  "net.minecraft.client.resources.model.BlockModelRotation": {
+   "net.minecraft.client.renderer.block.dispatch.BlockModelRotation": 2
+  },
+  "net.minecraft.client.resources.model.Material": {
+   "net.minecraft.client.resources.model.sprite.Material": 3
+  },
+  "net.minecraft.client.resources.model.ModelState": {
+   "net.minecraft.client.renderer.block.dispatch.ModelState": 3
+  },
+  "net.minecraft.data.models.BlockModelGenerators": {
+   "net.minecraft.client.data.models.BlockModelGenerators": 1
+  },
+  "net.minecraft.data.models.ItemModelGenerators": {
+   "net.minecraft.client.data.models.ItemModelGenerators": 1
+  },
+  "net.minecraft.data.models.blockstates.MultiPartGenerator": {
+   "net.minecraft.client.data.models.blockstates.MultiPartGenerator": 2
+  },
+  "net.minecraft.data.models.blockstates.MultiVariantGenerator": {
+   "net.minecraft.client.data.models.blockstates.MultiVariantGenerator": 1
+  },
+  "net.minecraft.data.models.blockstates.PropertyDispatch": {
+   "net.minecraft.client.data.models.blockstates.PropertyDispatch": 1
+  },
+  "net.minecraft.data.models.blockstates.Variant": {
+   "net.minecraft.client.renderer.block.dispatch.Variant": 2
+  },
+  "net.minecraft.data.models.model.ModelLocationUtils": {
+   "net.minecraft.client.data.models.model.ModelLocationUtils": 3
+  },
+  "net.minecraft.data.models.model.ModelTemplate": {
+   "net.minecraft.client.data.models.model.ModelTemplate": 1
+  },
+  "net.minecraft.data.models.model.ModelTemplates": {
+   "net.minecraft.client.data.models.model.ModelTemplates": 3
+  },
+  "net.minecraft.data.models.model.TextureMapping": {
+   "net.minecraft.client.data.models.model.TextureMapping": 3
+  },
+  "net.minecraft.data.models.model.TextureSlot": {
+   "net.minecraft.client.data.models.model.TextureSlot": 1
+  },
+  "net.minecraft.data.tags.ItemTagsProvider": {
+   "net.neoforged.neoforge.common.data.ItemTagsProvider": 4
+  },
+  "net.minecraft.gametest.framework.GameTest": {
+   "net.neoforged.testframework.gametest.GameTest": 5
+  },
+  "net.minecraft.world.entity.animal.Bee": {
+   "net.minecraft.world.entity.animal.bee.Bee": 1
+  },
+  "net.minecraft.world.entity.animal.Cat": {
+   "net.minecraft.world.entity.animal.feline.Cat": 1
+  },
+  "net.minecraft.world.entity.animal.Chicken": {
+   "net.minecraft.world.entity.animal.chicken.Chicken": 4
+  },
+  "net.minecraft.world.entity.animal.Cow": {
+   "net.minecraft.world.entity.animal.cow.Cow": 2
+  },
+  "net.minecraft.world.entity.animal.Fox": {
+   "net.minecraft.world.entity.animal.fox.Fox": 1
+  },
+  "net.minecraft.world.entity.animal.Pig": {
+   "net.minecraft.world.entity.animal.pig.Pig": 3
+  },
+  "net.minecraft.world.entity.animal.Sheep": {
+   "net.minecraft.world.entity.animal.sheep.Sheep": 7
+  },
+  "net.minecraft.world.entity.animal.WaterAnimal": {
+   "net.minecraft.world.entity.animal.fish.WaterAnimal": 3
+  },
+  "net.minecraft.world.entity.animal.horse.AbstractHorse": {
+   "net.minecraft.world.entity.animal.equine.AbstractHorse": 1
+  },
+  "net.minecraft.world.entity.monster.AbstractIllager": {
+   "net.minecraft.world.entity.monster.illager.AbstractIllager": 1
+  },
+  "net.minecraft.world.entity.monster.AbstractSkeleton": {
+   "net.minecraft.world.entity.monster.skeleton.AbstractSkeleton": 2
+  },
+  "net.minecraft.world.entity.monster.Bogged": {
+   "net.minecraft.world.entity.monster.skeleton.Bogged": 2
+  },
+  "net.minecraft.world.entity.monster.Drowned": {
+   "net.minecraft.world.entity.monster.zombie.Drowned": 2
+  },
+  "net.minecraft.world.entity.monster.Husk": {
+   "net.minecraft.world.entity.monster.zombie.Husk": 2
+  },
+  "net.minecraft.world.entity.monster.Skeleton": {
+   "net.minecraft.world.entity.monster.skeleton.Skeleton": 3
+  },
+  "net.minecraft.world.entity.monster.Spider": {
+   "net.minecraft.world.entity.monster.spider.Spider": 2
+  },
+  "net.minecraft.world.entity.monster.Stray": {
+   "net.minecraft.world.entity.monster.skeleton.Stray": 3
+  },
+  "net.minecraft.world.entity.monster.WitherSkeleton": {
+   "net.minecraft.world.entity.monster.skeleton.WitherSkeleton": 1
+  },
+  "net.minecraft.world.entity.monster.Zombie": {
+   "net.minecraft.world.entity.monster.zombie.Zombie": 6
+  },
+  "net.minecraft.world.entity.monster.ZombifiedPiglin": {
+   "net.minecraft.world.entity.monster.zombie.ZombifiedPiglin": 1
+  },
+  "net.minecraft.world.entity.npc.Villager": {
+   "net.minecraft.world.entity.npc.villager.Villager": 1
+  },
+  "net.minecraft.world.entity.npc.VillagerProfession": {
+   "net.minecraft.world.entity.npc.villager.VillagerProfession": 1
+  },
+  "net.minecraft.world.entity.projectile.AbstractArrow": {
+   "net.minecraft.world.entity.projectile.arrow.AbstractArrow": 10
+  },
+  "net.minecraft.world.entity.projectile.AbstractHurtingProjectile": {
+   "net.minecraft.world.entity.projectile.hurtingprojectile.AbstractHurtingProjectile": 1
+  },
+  "net.minecraft.world.entity.projectile.Arrow": {
+   "net.minecraft.world.entity.projectile.arrow.Arrow": 1
+  },
+  "net.minecraft.world.entity.projectile.LargeFireball": {
+   "net.minecraft.world.entity.projectile.hurtingprojectile.LargeFireball": 1
+  },
+  "net.minecraft.world.entity.projectile.SmallFireball": {
+   "net.minecraft.world.entity.projectile.hurtingprojectile.SmallFireball": 1
+  },
+  "net.minecraft.world.entity.projectile.ThrowableItemProjectile": {
+   "net.minecraft.world.entity.projectile.throwableitemprojectile.ThrowableItemProjectile": 5
+  },
+  "net.minecraft.world.entity.projectile.ThrownTrident": {
+   "net.minecraft.world.entity.projectile.arrow.ThrownTrident": 2
+  },
+  "net.minecraft.world.entity.projectile.windcharge.AbstractWindCharge": {
+   "net.minecraft.world.entity.projectile.hurtingprojectile.windcharge.AbstractWindCharge": 1
+  },
+  "net.minecraft.world.entity.projectile.windcharge.WindCharge": {
+   "net.minecraft.world.entity.projectile.hurtingprojectile.windcharge.WindCharge": 1
+  },
+  "net.minecraft.world.entity.vehicle.AbstractMinecart": {
+   "net.minecraft.world.entity.vehicle.minecart.AbstractMinecart": 1
+  },
+  "net.minecraft.world.item.ArmorMaterial": {
+   "net.minecraft.world.item.equipment.ArmorMaterial": 7
+  },
+  "net.minecraft.world.item.ArmorMaterials": {
+   "net.minecraft.world.item.equipment.ArmorMaterials": 1
+  },
+  "net.minecraft.world.item.armortrim.ArmorTrim": {
+   "net.minecraft.world.item.equipment.trim.ArmorTrim": 2
+  },
+  "net.minecraft.world.item.armortrim.TrimMaterial": {
+   "net.minecraft.world.item.equipment.trim.TrimMaterial": 7
+  },
+  "net.minecraft.world.item.armortrim.TrimPattern": {
+   "net.minecraft.world.item.equipment.trim.TrimPattern": 3
+  },
+  "net.minecraft.world.item.armortrim.TrimPatterns": {
+   "net.minecraft.world.item.equipment.trim.TrimPatterns": 1
+  },
+  "net.minecraft.world.level.BlockAndTintGetter": {
+   "net.minecraft.client.renderer.block.BlockAndTintGetter": 6
+  },
+  "net.minecraft.world.level.GameRules": {
+   "net.minecraft.world.level.gamerules.GameRules": 8
+  },
+  "net.neoforged.neoforge.client.model.data.ModelData": {
+   "net.neoforged.neoforge.model.data.ModelData": 23
+  },
+  "net.neoforged.neoforge.client.model.data.ModelProperty": {
+   "net.neoforged.neoforge.model.data.ModelProperty": 13
+  },
+  "net.neoforged.neoforge.common.data.SpriteSourceProvider": {
+   "net.neoforged.neoforge.client.data.SpriteSourceProvider": 1
+  },
+  "net.neoforged.neoforge.common.util.TriState": {
+   "net.minecraft.util.TriState": 6
+  },
+  "net.neoforged.neoforge.fluids.FluidUtil": {
+   "net.neoforged.neoforge.transfer.fluid.FluidUtil": 11
+  },
+  "net.neoforged.neoforge.fluids.IFluidTank": {
+   "mekanism.api.fluid.IFluidTank": 1
+  }
+ },
+ "decls": {
+  "BarrelBlock(Supplier,Supplier,float)": {
+   "Config.Server.StorageConfig config, float explosionResistance, Properties properties": 1
+  },
+  "Entry(BlockPos,UUID,List,List)": {
+   "BlockPos pos, UUID owner": 1
+  },
+  "Entry(ResourceLocation,ItemEntry)": {
+   "Identifier itemId, ItemEntry entry": 1
+  },
+  "Entry(ResourceLocation,ItemStack,boolean,AspectList)": {
+   "Identifier id, ItemStack output, boolean queued, AspectList aspects": 1
+  },
+  "FuelSlot(ItemStackHandler,int,int,int,Level)": {
+   "ItemStacksResourceHandler items, int index, int x, int y, Level level": 1
+  },
+  "Task(SealPos,TaskTarget)": {
+   "TaskTarget target, @Nullable SealPos origin": 1
+  },
+  "Variant(DataComponentPredicate,AspectList)": {
+   "DataComponentMatchers matcher, AspectList aspects": 1
+  },
+  "accept(ResourceLocation,Recipe,AdvancementHolder,)": {
+   "ResourceKey<Recipe<?>> id, Recipe<?> recipe, @Nullable AdvancementHolder advancement, ICondition... conditions": 1
+  },
+  "accept(int)": {
+   "int amount, TransactionContext transaction": 1
+  },
+  "accept(long)": {
+   "long amount, TransactionContext transaction": 1
+  },
+  "actuallyHurt(DamageSource,float)": {
+   "ServerLevel level, DamageSource source, float amount": 1
+  },
+  "add(AEColor,ResourceLocation,ItemDefinition)": {
+   "AEColor v, Identifier id, ItemDefinition<T> is": 1
+  },
+  "add(HashedItem,long,Action)": {
+   "ItemResource type, long amount, TransactionContext transaction": 1
+  },
+  "add(ResourceLocation)": {
+   "Identifier id": 1
+  },
+  "add(ResourceLocation,Vec3,Vec3,int,boolean)": {
+   "Identifier style, Vec3 at, Vec3 motion, int color, boolean directed": 1
+  },
+  "add(ResourceLocation,int)": {
+   "Identifier aspect, int amount": 1
+  },
+  "add(long,Action)": {
+   "long amount, TransactionContext transaction": 1
+  },
+  "addAdditionalSaveData(CompoundTag)": {
+   "ValueOutput output": 27,
+   "ValueOutput tag": 13
+  },
+  "addEffect(ResourceLocation,CompoundTag,Vec3,Vec3,float,float)": {
+   "Identifier entityTypeName, CompoundTag entityNbt, Vec3 position, Vec3 collapsePosition, float yRot, float xRot": 1
+  },
+  "addItem(ItemStack)": {
+   "ItemResource itemType, int amount, TransactionContext transaction": 1
+  },
+  "addItem(ItemStack,int)": {
+   "ItemResource type, int amount, int slot": 1
+  },
+  "addRecipe(String,IIngredientWithAmount,long)": {
+   "String name, IIngredientWithAmount input, int output": 1
+  },
+  "addSlot(int,ItemStack)": {
+   "int slot, int amount": 1
+  },
+  "addSlots(InventorySlotHelper,IContentsListener,IContentsListener)": {
+   "MekContainerHelper<IInventorySlot> builder, IContentsListener listener, IContentsListener updateSortingListener": 4
+  },
+  "addToInventory(Level,BlockPos,IItemHandler,int,boolean)": {
+   "Level level, BlockPos pos, @Nullable ResourceHandler<ItemResource> inventory, int min, boolean force, TransactionContext transaction": 1
+  },
+  "addToTooltip(TooltipContext,Consumer,TooltipFlag)": {
+   "Item.TooltipContext context, Consumer<Component> tooltipAdder, TooltipFlag tooltipFlag, DataComponentGetter componentGetter": 2
+  },
+  "advance(Player,ResourceLocation)": {
+   "Player player, Identifier research": 1
+  },
+  "advancementId(ResourceLocation,String)": {
+   "ResourceKey<Recipe<?>> id, String folder": 1
+  },
+  "amount(ResourceLocation)": {
+   "Identifier aspect": 1
+  },
+  "appendHoverText(ItemStack,TooltipContext,List,TooltipFlag)": {
+   "ItemStack stack, Item.TooltipContext context, TooltipDisplay display, Consumer<Component> tooltip, TooltipFlag flag": 30,
+   "ItemStack stack, Item.TooltipContext context, TooltipDisplay display, Consumer<Component> tooltipComponents, TooltipFlag tooltipFlag": 2,
+   "ItemStack stack, Item.TooltipContext context, TooltipDisplay tooltipDisplay, Consumer<Component> tooltipAdder, TooltipFlag flag": 36,
+   "ItemStack stack, TooltipContext context, TooltipDisplay tooltipDisplay, Consumer<Component> tooltipAdder, TooltipFlag flag": 4
+  },
+  "appendHoverText(TooltipContext,List)": {
+   "Item.TooltipContext context, Consumer<Component> tooltipComponents": 1
+  },
+  "apply(ItemStack)": {
+   "ItemStack stack, HolderLookup.Provider registries": 1
+  },
+  "apply(Map<ResourceLocation,CompoundTag>,ResourceManager,ProfilerFiller)": {
+   "Map<Identifier, BackpackTemplate> templates, ResourceManager resourceManager, ProfilerFiller profiler": 1
+  },
+  "apply(Map<ResourceLocation,JsonElement>,ResourceManager,ProfilerFiller)": {
+   "Map<Identifier, JsonElement> entries, ResourceManager resourceManager, ProfilerFiller profilerFiller": 1,
+   "Map<Identifier, JsonElement> registries, ResourceManager resourceManagerIn, ProfilerFiller profilerIn": 1
+  },
+  "apply(Provider,FissionReactorMultiblockData)": {
+   "FissionReactorMultiblockData data, TransactionContext transaction": 1
+  },
+  "apply(Provider,FusionReactorMultiblockData)": {
+   "FusionReactorMultiblockData data, TransactionContext transaction": 1
+  },
+  "apply(Provider,SPSMultiblockData)": {
+   "SPSMultiblockData data, TransactionContext transaction": 1
+  },
+  "apply(Provider,TankMultiblockData)": {
+   "TankMultiblockData data, TransactionContext transaction": 1
+  },
+  "apply(Provider,TurbineMultiblockData)": {
+   "TurbineMultiblockData data, TransactionContext transaction": 1
+  },
+  "applyEffectTick(LivingEntity,int)": {
+   "ServerLevel level, LivingEntity mob, int amplification": 5,
+   "ServerLevel serverLevel, LivingEntity entity, int amplifier": 2
+  },
+  "applyImplicitComponents(DataComponentInput)": {
+   "DataComponentGetter componentInput": 3,
+   "DataComponentGetter components": 7,
+   "DataComponentGetter input": 25
+  },
+  "assemble(AlchemyArrayInput,Provider)": {
+   "AlchemyArrayInput input": 1
+  },
+  "assemble(AraVitaeInput,Provider)": {
+   "AraVitaeInput recipeInput": 1
+  },
+  "assemble(AthanorRecipeInput,Provider)": {
+   "AthanorRecipeInput input": 1
+  },
+  "assemble(CraftingInput,Provider)": {
+   "CraftingInput input": 21,
+   "CraftingInput inv": 8
+  },
+  "assemble(CrucibleRecipeInput,Provider)": {
+   "CrucibleRecipeInput input": 1
+  },
+  "assemble(DustTriggerInput,Provider)": {
+   "DustTriggerInput input": 3
+  },
+  "assemble(FlaskInput,Provider)": {
+   "FlaskInput container": 1
+  },
+  "assemble(ForgeInput,Provider)": {
+   "ForgeInput input": 4
+  },
+  "assemble(IArcaneCraftingInput,Provider)": {
+   "IArcaneCraftingInput input": 2
+  },
+  "assemble(INPUT,Provider)": {
+   "INPUT input": 1
+  },
+  "assemble(InfusionInput,Provider)": {
+   "InfusionInput input": 3
+  },
+  "assemble(MeteorInput,Provider)": {
+   "MeteorInput input": 1
+  },
+  "assemble(RecipeInput,Provider)": {
+   "RecipeInput input": 1
+  },
+  "assemble(SentientDowngradeInput,Provider)": {
+   "SentientDowngradeInput container": 1
+  },
+  "assemble(SingleChemicalRecipeInput,Provider)": {
+   "SingleChemicalRecipeInput input": 1
+  },
+  "assemble(SingleItemChemicalRecipeInput,Provider)": {
+   "SingleItemChemicalRecipeInput input": 1
+  },
+  "assemble(SingleRecipeInput,Provider)": {
+   "SingleRecipeInput input": 1
+  },
+  "assemble(SmithingRecipeInput,Provider)": {
+   "SmithingRecipeInput input": 1,
+   "SmithingRecipeInput inv": 1
+  },
+  "assemble(TabulaVitaeInput,Provider)": {
+   "TabulaVitaeInput container": 1
+  },
+  "available(ServerPlayer,Holder,boolean)": {
+   "Player player, Holder<IAspect> aspect, boolean fromBonus": 1
+  },
+  "bake(ConnectedBakeContext,FrameKit,Direction)": {
+   "ModelBaker baker, FrameKit kit, Direction face": 1
+  },
+  "bake(ConnectedBakeContext,ResourceLocation)": {
+   "ModelBaker baker, Identifier directory": 1
+  },
+  "bar(GuiGraphics,int,int,int,SpellSummary,int,int)": {
+   "GuiGraphicsExtractor graphics, int x, int right, int y, SpellSummary summary, int mouseX, int mouseY": 1
+  },
+  "blockState(ResourceLocation,BlockState,boolean)": {
+   "Identifier research, BlockState state, boolean withItemForm": 1
+  },
+  "blocks(ResourceLocation,)": {
+   "Identifier research, Block... blocks": 1
+  },
+  "brightness(ServerLevel,BlockPos)": {
+   "ServerLevel level, LivingEntity mob": 1
+  },
+  "build()": {
+   "Item.Properties p": 1,
+   "Item.Properties props": 1
+  },
+  "buildRecipes(RecipeOutput)": {
+   "": 2
+  },
+  "builder(Optional ResourceLocation)": {
+   "@ZenCodeType.Optional Identifier textureLocation": 1
+  },
+  "burn()": {
+   "FuelValues fuelValues, @Nullable TransactionContext transaction": 1
+  },
+  "byId(ResourceLocation)": {
+   "Identifier id": 2
+  },
+  "byKey(Level,ResourceLocation)": {
+   "Level level, ResourceKey<Recipe<?>> id": 1
+  },
+  "canPerformAction(ItemStack,ItemAbility)": {
+   "ItemInstance instance, ItemAbility action": 3,
+   "ItemInstance stack, ItemAbility ability": 1
+  },
+  "canPlaceLiquid(Player,BlockGetter,BlockPos,BlockState,Fluid)": {
+   "@Nullable LivingEntity owner, BlockGetter world, BlockPos pos, BlockState state, Fluid fluid": 5,
+   "@Nullable LivingEntity user, BlockGetter level, BlockPos pos, BlockState state, Fluid fluid": 1
+  },
+  "canReplace(BlockPos,boolean,boolean)": {
+   "ServerLevel level, BlockPos pos, boolean checkNodes, boolean isPathfinding": 1
+  },
+  "causeFallDamage(float,float,DamageSource)": {
+   "double fallDistance, float damageModifier, DamageSource source": 1,
+   "double fallDistance, float multiplier, DamageSource source": 1
+  },
+  "cells(ItemStack,Level,BlockPos,Direction,Player)": {
+   "BlockPos clicked, Direction face, Direction facing, int orientation": 1
+  },
+  "charTyped(char,int)": {
+   "CharacterEvent event": 4
+  },
+  "charge(RecipeOutput,ResourceLocation,ItemLike,ItemLike)": {
+   "RecipeOutput consumer, Identifier id, ItemLike input, ItemLike output": 1
+  },
+  "choose(ResourceLocation)": {
+   "@Nullable Identifier id": 1
+  },
+  "clamp(MutableQuadView,AABB)": {
+   "MutableQuad quad, AABB bb": 1
+  },
+  "clicked(int,int,ClickType,Player)": {
+   "int slotId, int button, ContainerInput clickType, Player player": 4,
+   "int slotId, int dragType, ContainerInput clickType, Player player": 4,
+   "int slotId, int dragType, ContainerInput containerInput, Player player": 1
+  },
+  "codec(Codec,LootContextParamSet)": {
+   "Codec<T> codec, ContextKeySet params": 1
+  },
+  "collect(ServerLevel,ISealEntity,IGolemAPI,Task,SupplyOrder)": {
+   "ServerLevel level, ISealEntity seal, IGolemAPI golem, Task task, ProvisionRequest request": 1
+  },
+  "column(Block,String,String)": {
+   "BlockModelGenerators blockModels, Block block, String side, String end": 1
+  },
+  "complete(ServerPlayer,ResourceLocation)": {
+   "ServerPlayer player, Identifier id": 1
+  },
+  "conditionCodec(LootContextParamSet)": {
+   "ContextKeySet params": 1
+  },
+  "consume(ItemStack,Player,int)": {
+   "ItemAccess itemAccess, Player player, int extra": 1
+  },
+  "contains(INPUT)": {
+   "TypedInstance<KEY> input": 1
+  },
+  "context(ServerPlayer)": {
+   "": 1
+  },
+  "copyWithAmount(long)": {
+   "int amount": 1
+  },
+  "costs(GuiGraphics,int,int,SpellSummary,int,int)": {
+   "GuiGraphicsExtractor graphics, int x, int y, SpellSummary summary, int mouseX, int mouseY": 1
+  },
+  "create(ChemicalTankTier,IContentsListener)": {
+   "TileEntityChemicalTank tile, @Nullable IContentsListener listener": 1
+  },
+  "create(EnergyCubeTier,IContentsListener)": {
+   "TileEntityEnergyCube tile, @Nullable IContentsListener listener": 1
+  },
+  "create(IExtendedFluidTank,IChemicalTank)": {
+   "IFluidTank fluidTank, IChemicalTank gasTank": 1
+  },
+  "create(MultiblockData,IntSupplier,Predicate,IContentsListener)": {
+   "MultiblockData multiblock, LongSupplier capacity, Predicate<FluidResource> validator, @Nullable IContentsListener listener": 1
+  },
+  "create(Registry,ResourceLocation)": {
+   "Registry<PlacedFeature> placedFeatures, Identifier name": 1
+  },
+  "create(ResourceLocation)": {
+   "Identifier material": 1
+  },
+  "create(ResourceLocation,DataComponentPatch,long)": {
+   "Identifier id, DataComponentPatch ignored, long amount": 1
+  },
+  "create(ResourceLocation,boolean)": {
+   "Identifier name, boolean value": 1
+  },
+  "create(ServerLevel,ResourceLocation,BlockPos)": {
+   "ServerLevel level, Identifier template, BlockPos anchor": 1
+  },
+  "create(Supplier,Consumer)": {
+   "Supplier<Object> supplier, Consumer<Object> consumer, @Nullable Object defaultValue": 1
+  },
+  "create(double,double)": {
+   "float dissipationPercent, float refractionPercent": 1
+  },
+  "createHolder(ResourceKey,ResourceLocation)": {
+   "ResourceKey<? extends Registry<SoundEvent>> registryKey, Identifier key": 1,
+   "ResourceKey<? extends Registry<T>> registryKey, Identifier key": 1
+  },
+  "createParticle(ChemicalParticleOptions,ClientLevel,double,double,double,double,double,double)": {
+   "ChemicalParticleOptions type, ClientLevel level, double x, double y, double z, double sx, double sy, double sz, RandomSource random": 1
+  },
+  "createParticle(LaserParticleData,ClientLevel,double,double,double,double,double,double)": {
+   "LaserParticleData data, ClientLevel world, double x, double y, double z, double xSpeed, double ySpeed, double zSpeed, RandomSource random": 1
+  },
+  "createParticle(SimpleParticleType,ClientLevel,double,double,double,double,double,double)": {
+   "SimpleParticleType type, ClientLevel world, double x, double y, double z, double xSpeed, double ySpeed, double zSpeed, RandomSource random": 4
+  },
+  "createSingleBodyLayer(boolean)": {
+   "": 1
+  },
+  "cross(Block)": {
+   "BlockModelGenerators blockModels, Block block": 1
+  },
+  "cube(Block,String)": {
+   "BlockModelGenerators blockModels, Block block, String textureName, boolean item": 1
+  },
+  "customServerAiStep()": {
+   "ServerLevel level": 8
+  },
+  "deactivate(FrequencyType,FrequencyData)": {
+   "Level level, FrequencyType<FREQ> type, FrequencyData frequencyData": 1
+  },
+  "decrementOpeners(Player,Level,BlockPos,BlockState)": {
+   "LivingEntity livingEntity, Level level, BlockPos pos, BlockState state": 1
+  },
+  "deserialize(CompoundTag,Provider)": {
+   "ValueInput ejectorInput": 1,
+   "ValueInput securityInput": 1
+  },
+  "destination(Task)": {
+   "BlockPos pos": 1
+  },
+  "doHurtTarget(Entity)": {
+   "ServerLevel level, Entity target": 7,
+   "ServerLevel serverLevel, Entity target": 2
+  },
+  "doUnderWaterConversion()": {
+   "ServerLevel level": 2
+  },
+  "doWork(int)": {
+   "ServerLevel level, int ticksSinceLastCall": 1
+  },
+  "drain(IExtendedFluidTank,IContentsListener,int,int)": {
+   "IFluidTank fluidTank, @Nullable IContentsListener listener, int x, int y": 1
+  },
+  "draw(AlchemyArrayRecipe,IRecipeSlotsView,GuiGraphics,double,double)": {
+   "AlchemyArrayRecipe recipe, IRecipeSlotsView recipeSlotsView, GuiGraphicsExtractor guiGraphics, double mouseX, double mouseY": 1
+  },
+  "draw(AraVitaeRecipe,IRecipeSlotsView,GuiGraphics,double,double)": {
+   "AraVitaeRecipe recipe, IRecipeSlotsView recipeSlotsView, GuiGraphicsExtractor guiGraphics, double mouseX, double mouseY": 1
+  },
+  "draw(AthanorRecipe,IRecipeSlotsView,GuiGraphics,double,double)": {
+   "AthanorRecipe recipe, IRecipeSlotsView recipeSlotsView, GuiGraphicsExtractor guiGraphics, double mouseX, double mouseY": 1
+  },
+  "draw(BloodTankUpgradeJEIRecipe,IRecipeSlotsView,GuiGraphics,double,double)": {
+   "BloodTankUpgradeJEIRecipe recipe, IRecipeSlotsView recipeSlotsView, GuiGraphicsExtractor guiGraphics, double mouseX, double mouseY": 1
+  },
+  "draw(BoilerRecipeViewerRecipe,IRecipeSlotsView,GuiGraphics,double,double)": {
+   "BoilerRecipeViewerRecipe recipe, IRecipeSlotsView recipeSlotView, GuiGraphicsExtractor guiGraphics, double mouseX, double mouseY": 1
+  },
+  "draw(DisenchantJEIRecipe,IRecipeSlotsView,GuiGraphics,double,double)": {
+   "DisenchantJEIRecipe recipe, IRecipeSlotsView recipeSlotsView, GuiGraphicsExtractor guiGraphics, double mouseX, double mouseY": 1
+  },
+  "draw(FlaskCombinationJEIRecipe,IRecipeSlotsView,GuiGraphics,double,double)": {
+   "FlaskCombinationJEIRecipe recipe, IRecipeSlotsView recipeSlotsView, GuiGraphicsExtractor guiGraphics, double mouseX, double mouseY": 1
+  },
+  "draw(FlaskRecipe,IRecipeSlotsView,GuiGraphics,double,double)": {
+   "FlaskRecipe recipe, IRecipeSlotsView recipeSlotsView, GuiGraphicsExtractor guiGraphics, double mouseX, double mouseY": 1
+  },
+  "draw(ForgeRecipe,IRecipeSlotsView,GuiGraphics,double,double)": {
+   "ForgeRecipe recipe, IRecipeSlotsView recipeSlotsView, GuiGraphicsExtractor guiGraphics, double mouseX, double mouseY": 2
+  },
+  "draw(GuiGraphics)": {
+   "GuiGraphicsExtractor guiGraphics": 3
+  },
+  "draw(GuiGraphics,Font)": {
+   "GuiGraphicsExtractor graphics, Font font": 1
+  },
+  "draw(GuiGraphics,float,int,int)": {
+   "GuiGraphicsExtractor guiGraphics, float partialTicks, int drawX, int drawY": 3
+  },
+  "draw(GuiGraphics,int,int)": {
+   "GuiGraphicsExtractor guiGraphics, int xOffset, int yOffset": 1
+  },
+  "draw(IEssentiaConduit)": {
+   "IEssentiaTransport container": 1
+  },
+  "draw(ImperfectRitualJEIRecipe,IRecipeSlotsView,GuiGraphics,double,double)": {
+   "ImperfectRitualJEIRecipe recipe, IRecipeSlotsView recipeSlotsView, GuiGraphicsExtractor guiGraphics, double mouseX, double mouseY": 1
+  },
+  "draw(MeteorRecipe,IRecipeSlotsView,GuiGraphics,double,double)": {
+   "MeteorRecipe recipe, IRecipeSlotsView recipeSlotsView, GuiGraphicsExtractor guiGraphics, double mouseX, double mouseY": 1
+  },
+  "draw(RECIPE,IRecipeSlotsView,GuiGraphics,double,double)": {
+   "RECIPE recipe, IRecipeSlotsView recipeSlotsView, GuiGraphicsExtractor guiGraphics, double mouseX, double mouseY": 1
+  },
+  "draw(RecipeHolder,IRecipeSlotsView,GuiGraphics,double,double)": {
+   "RecipeHolder<ChemicalChemicalToChemicalRecipe> recipeHolder, IRecipeSlotsView recipeSlotsView, GuiGraphicsExtractor guiGraphics, double mouseX, double mouseY": 1,
+   "RecipeHolder<ChemicalCrystallizerRecipe> recipeHolder, IRecipeSlotsView recipeSlotsView, GuiGraphicsExtractor guiGraphics, double mouseX, double mouseY": 1
+  },
+  "draw(RitualJEIRecipe,IRecipeSlotsView,GuiGraphics,double,double)": {
+   "RitualJEIRecipe recipe, IRecipeSlotsView recipeSlotsView, GuiGraphicsExtractor guiGraphics, double mouseX, double mouseY": 1
+  },
+  "draw(TabulaVitaeRecipe,IRecipeSlotsView,GuiGraphics,double,double)": {
+   "TabulaVitaeRecipe recipe, IRecipeSlotsView recipeSlotsView, GuiGraphicsExtractor guiGraphics, double mouseX, double mouseY": 1
+  },
+  "drawBackground(GuiGraphics,int,int,float)": {
+   "GuiGraphicsExtractor guiGraphics, int mouseX, int mouseY, float partialTicks": 44,
+   "GuiGraphicsExtractor guiGraphics, int mx, int my, float partialTicks": 1
+  },
+  "drawContents(GuiGraphics)": {
+   "GuiGraphicsExtractor guiGraphics": 2
+  },
+  "drawLine(GuiGraphics,int,int,int,int)": {
+   "GuiGraphicsExtractor graphics, int x1, int y1, int x2, int y2": 1
+  },
+  "drawLine(PoseStack,VertexConsumer,Vec3,Vec3)": {
+   "Matrix4f matrix, VertexConsumer consumer, Vec3 from, Vec3 to": 1
+  },
+  "dropContents(Level,BlockPos,IItemHandler)": {
+   "Level level, BlockPos pos, ResourceHandler<ItemResource> handler": 1
+  },
+  "dropFromLootTable(DamageSource,boolean)": {
+   "ServerLevel level, DamageSource source, boolean playerKilled": 1
+  },
+  "effect(ResourceLocation)": {
+   "Identifier effect": 1
+  },
+  "emit(BiConsumer<ResourceLocation,Supplier,Item)": {
+   "ItemModelGenerators itemModels, Item item, int color": 1
+  },
+  "emit(Consumer,Block)": {
+   "BlockModelGenerators blockModels, Block block": 1
+  },
+  "enchantment(ResourceLocation)": {
+   "Identifier enchantment": 1
+  },
+  "entities(ResourceLocation,Predicate)": {
+   "Identifier research, Predicate<Entity> test": 1
+  },
+  "entityInside(BlockState,Level,BlockPos,Entity)": {
+   "BlockState state, Level level, BlockPos pos, Entity entity, InsideBlockEffectApplier applier, boolean intersects": 5,
+   "BlockState state, Level level, BlockPos pos, Entity entity, InsideBlockEffectApplier effectApplier, boolean flag": 3,
+   "BlockState state, Level level, BlockPos pos, Entity entity, InsideBlockEffectApplier effectApplier, boolean isPrecise": 6,
+   "BlockState state, Level level, BlockPos pos, Entity entity, InsideBlockEffectApplier effects, boolean flag": 1
+  },
+  "entityType(ResourceLocation,EntityType)": {
+   "Identifier research, EntityType<?> type": 1
+  },
+  "event(ServerLevel,EntityType,MobSpawnType,BlockPos)": {
+   "ServerLevel level, EntityType<? extends Mob> type, EntitySpawnReason reason, BlockPos pos": 1
+  },
+  "exists(ResourceLocation)": {
+   "Identifier id": 1
+  },
+  "field(GuiGraphics,int,int,int,int)": {
+   "GuiGraphicsExtractor graphics, int x, int y, int width, int height": 1
+  },
+  "fill(IExtendedFluidTank,IContentsListener,int,int)": {
+   "IFluidTank fluidTank, @Nullable IContentsListener listener, int x, int y": 1
+  },
+  "fixedAmountCodec(long)": {
+   "int amount": 1
+  },
+  "flame(VertexConsumer,Matrix4f,float,float,float)": {
+   "VertexConsumer buffer, Matrix4fc matrix, float radius, float height, float alpha": 1
+  },
+  "flush(GuiGraphics)": {
+   "GuiGraphicsExtractor graphics": 1
+  },
+  "from(Vector3f,Vector3f)": {
+   "Vector3fc v1, Vector3fc v2": 1
+  },
+  "fromTag(Provider,CompoundTag)": {
+   "ValueInput input": 2
+  },
+  "gatherData(GatherDataEvent)": {
+   "GatherDataEvent.Client event": 1,
+   "GatherDataEvent.Client evt": 2
+  },
+  "generate(BiConsumer<ResourceLocation,Supplier)": {
+   "BiConsumer<Identifier, ModelInstance> output": 1
+  },
+  "generate(Provider,ExistingFileHelper)": {
+   "HolderLookup.Provider registries": 1
+  },
+  "get(FluidRenderData,ValveData)": {
+   "ValveData valveData, BlockPos valveLocation, float mainFluidHeight, BlockPos renderLocation, int multiblockHeight": 1
+  },
+  "get(ResourceLocation)": {
+   "Identifier id": 1,
+   "Identifier meshLocation": 1
+  },
+  "getAnalogOutputSignal(BlockState,Level,BlockPos)": {
+   "BlockState blockState, Level level, BlockPos pos, Direction direction": 3,
+   "BlockState blockState, Level world, BlockPos pos, Direction direction": 2,
+   "BlockState state, Level level, BlockPos pos, Direction direction": 9,
+   "BlockState state, Level level, BlockPos pos, Direction fromDirection": 2
+  },
+  "getArmorLayerTintColor(ItemStack,LivingEntity,Layer,int,int)": {
+   "ItemStack stack, EquipmentClientInfo.Layer layer, int layerIdx, int fallbackColor": 1
+  },
+  "getBaseExperienceReward()": {
+   "ServerLevel level": 1
+  },
+  "getBlockModel(ResourceLocation)": {
+   "Identifier textureRL": 1
+  },
+  "getBuilder(RecipeOutput,ResourceLocation)": {
+   "RecipeOutput recipeOutput, ResourceKey<Recipe<?>> id": 1
+  },
+  "getBurnTime(ItemStack,RecipeType)": {
+   "ItemStack itemStack, @Nullable RecipeType<?> recipeType, FuelValues fuelValues": 1
+  },
+  "getById(ResourceLocation)": {
+   "Identifier name": 1
+  },
+  "getCloneItemStack(BlockState,HitResult,LevelReader,BlockPos,Player)": {
+   "LevelReader level, BlockPos pos, BlockState state, boolean includeData": 7,
+   "LevelReader world, BlockPos pos, BlockState state, boolean includeData, Player player": 2
+  },
+  "getCloneItemStack(LevelReader,BlockPos,BlockState)": {
+   "LevelReader level, BlockPos pos, BlockState state, boolean includeData": 1
+  },
+  "getColor(ResourceLocation)": {
+   "Identifier element": 1
+  },
+  "getConfig(ResourceLocation)": {
+   "Identifier name": 1
+  },
+  "getContents()": {
+   "UUID storageId": 1
+  },
+  "getCount(HashedItem)": {
+   "ItemResource itemType": 1
+  },
+  "getDefense(Type)": {
+   "ArmorType armorType": 7
+  },
+  "getDrops(ServerLevel,BlockState,BlockPos)": {
+   "ServerLevel level, BlockState state, BlockPos pos, TransactionContext transaction": 1
+  },
+  "getEffect()": {
+   "RegistryAccess registryAccess": 1
+  },
+  "getEffect(ResourceLocation)": {
+   "Identifier rl": 1
+  },
+  "getElytraTexture(ItemStack,ENTITY)": {
+   "ItemStack stack, STATE state": 1
+  },
+  "getEnchantPowerBonus(BlockState,LevelReader,BlockPos)": {
+   "BlockState state, BlockGetter level, BlockPos pos": 3
+  },
+  "getEnchantmentLevel(ItemStack,Holder)": {
+   "ItemInstance instance, Holder<Enchantment> enchantment": 3
+  },
+  "getFlipDegrees(EntityEldritchHierophant)": {
+   "": 1
+  },
+  "getFluidHandler(Direction)": {
+   "AthanorBlockEntity tile, @Nullable Direction side": 1
+  },
+  "getHeight()": {
+   "Font font": 7
+  },
+  "getIcon(ChemicalStack)": {
+   "ChemicalResource resource": 1
+  },
+  "getIcon(FluidStack)": {
+   "FluidResource resource": 1
+  },
+  "getItem(int,int,ItemStack)": {
+   "int i, int index, ItemResource used": 1
+  },
+  "getListener(ContainerType<?,?,?>,IContentsListener)": {
+   "IContainerType<?, ?> type, IContentsListener saveOnlyListener": 1
+  },
+  "getMetadataSection(MetadataSectionSerializer)": {
+   "MetadataSectionType<T> type": 1
+  },
+  "getMode(ItemStack)": {
+   "ItemAccess itemAccess": 1
+  },
+  "getOcclusionShape(BlockState,BlockGetter,BlockPos)": {
+   "BlockState state": 12
+  },
+  "getOutput(ChemicalStack)": {
+   "TypedInstance<Chemical> input": 2
+  },
+  "getOutput(ChemicalStack,ChemicalStack)": {
+   "TypedInstance<Chemical> input1, TypedInstance<Chemical> input2": 1
+  },
+  "getOutput(FluidStack)": {
+   "TypedInstance<Fluid> input": 2
+  },
+  "getOutput(FluidStack,ChemicalStack)": {
+   "TypedInstance<Fluid> fluidStack, TypedInstance<Chemical> chemicalStack": 1
+  },
+  "getOutput(ItemStack)": {
+   "TypedInstance<Item> input": 5
+  },
+  "getOutput(ItemStack,ChemicalStack)": {
+   "TypedInstance<Item> inputItem, TypedInstance<Chemical> inputChemical": 3
+  },
+  "getOutput(ItemStack,ItemStack)": {
+   "TypedInstance<Item> input, TypedInstance<Item> extra": 1
+  },
+  "getParentLocation(JsonObject,ResourceLocation)": {
+   "JsonObject modelJson, Identifier modelLocation": 1
+  },
+  "getPosition(ResourceLocation)": {
+   "Identifier element": 1
+  },
+  "getProvider(ItemStack,InteractionHand)": {
+   "ItemResource itemType, InteractionHand hand": 1
+  },
+  "getRecipes(INPUT)": {
+   "TypedInstance<KEY> input": 2
+  },
+  "getRecipes(Level)": {
+   "ServerLevel level": 1
+  },
+  "getRemainingItems(CraftingInput,Level)": {
+   "CraftingInput ic, ServerLevel level": 2
+  },
+  "getRenderOffset(EntityBabyEnderman,float)": {
+   "EndermanRenderState state": 1
+  },
+  "getRenderType(ResourceLocation)": {
+   "Identifier name": 1
+  },
+  "getRenderType(T,MultiBufferSource)": {
+   "R renderState": 1
+  },
+  "getResource(PackType,ResourceLocation)": {
+   "PackType packType, Identifier location": 1
+  },
+  "getResult(List,ItemStack)": {
+   "List<OredictionificatorItemFilter> enabledFilters, ItemResource itemType": 1
+  },
+  "getShadowRadius(ThaumicSlime)": {
+   "SlimeRenderState state": 1
+  },
+  "getSource(HashedItem)": {
+   "ItemResource item": 1
+  },
+  "getSpawner(SpawnerData)": {
+   "Weighted<MobSpawnSettings.SpawnerData> parentEntry": 1
+  },
+  "getSprite(ResourceLocation)": {
+   "Identifier location": 1,
+   "Identifier spriteLocation": 1
+  },
+  "getSprite(ResourceLocation,Direction,RandomSource)": {
+   "Identifier blockName, @Nullable Direction direction, RandomSource rand": 1
+  },
+  "getStateForPlacement(ItemStack,BlockPos)": {
+   "ServerLevel level, ItemStack stack, BlockPos pos": 1
+  },
+  "getTemperature(int)": {
+   "": 1
+  },
+  "getTextureLocation(AbstractTaintSeed)": {
+   "TaintSeedRenderState state": 1
+  },
+  "getTextureLocation(AbstractTaintacle)": {
+   "TaintacleRenderState state": 1
+  },
+  "getTextureLocation(EntityArcaneBore)": {
+   "ArcaneBoreRenderState state": 1
+  },
+  "getTextureLocation(EntityBabyCreeper)": {
+   "CreeperRenderState state": 1
+  },
+  "getTextureLocation(EntityBabyEnderman)": {
+   "EndermanRenderState state": 1
+  },
+  "getTextureLocation(EntityBrainyDrowned)": {
+   "ZombieRenderState state": 1
+  },
+  "getTextureLocation(EntityBrainyHusk)": {
+   "ZombieRenderState state": 1
+  },
+  "getTextureLocation(EntityBrainyZombie)": {
+   "BrainyZombieRenderState state": 1
+  },
+  "getTextureLocation(EntityCultist)": {
+   "HumanoidRenderState state": 1
+  },
+  "getTextureLocation(EntityCultistCleric)": {
+   "State state": 1
+  },
+  "getTextureLocation(EntityCultistLeader)": {
+   "HumanoidRenderState state": 1
+  },
+  "getTextureLocation(EntityEldritchGuardian)": {
+   "EldritchGuardianRenderState state": 1
+  },
+  "getTextureLocation(EntityEldritchHierophant)": {
+   "HierophantRenderState state": 1
+  },
+  "getTextureLocation(EntityEldritchWarden)": {
+   "State state": 1
+  },
+  "getTextureLocation(EntityFireBat)": {
+   "BatRenderState state": 1
+  },
+  "getTextureLocation(EntityGolemDart)": {
+   "ArrowRenderState state": 1
+  },
+  "getTextureLocation(EntityInhabitedZombie)": {
+   "ZombieRenderState state": 1
+  },
+  "getTextureLocation(EntityMindSpider)": {
+   "MindSpiderRenderState state": 1
+  },
+  "getTextureLocation(EntityPech)": {
+   "PechRenderState state": 1
+  },
+  "getTextureLocation(EntityRobit)": {
+   "RobitRenderState state": 1
+  },
+  "getTextureLocation(EntityTaintCrawler)": {
+   "LivingEntityRenderState renderState": 1
+  },
+  "getTextureLocation(EntityTurretCrossbow)": {
+   "TurretCrossbowRenderState renderState": 1
+  },
+  "getTextureLocation(Slime)": {
+   "SlimeRenderState state": 1
+  },
+  "getTextureLocation(SpellBat)": {
+   "SpellBatRenderState state": 1
+  },
+  "getTextureLocation(T)": {
+   "S state": 1
+  },
+  "getTextureLocation(ThaumicSlime)": {
+   "SlimeRenderState state": 1
+  },
+  "getTextureLocation(Vex)": {
+   "VexRenderState state": 1
+  },
+  "getThreshold(long)": {
+   "int target": 1
+  },
+  "getType(ChemicalStack)": {
+   "": 1
+  },
+  "getType(FluidStack)": {
+   "": 1
+  },
+  "getUpgradeData(RecipeUpgradeType,ItemStack)": {
+   "RecipeUpgradeType type, ItemAccess itemAccess, TransactionContext transaction": 1
+  },
+  "getWhiteOverlayProgress(EntityBabyCreeper,float)": {
+   "CreeperRenderState state": 1
+  },
+  "getWoodType(IDataComponentHolderExtension)": {
+   "DataComponentHolder componentHolder": 1
+  },
+  "glow(PoseStack,MultiBufferSource,Vector3f,float)": {
+   "PoseStack pose, SubmitNodeCollector collector, Vector3f point, float alpha": 1
+  },
+  "grant(ServerPlayer,ResourceLocation)": {
+   "ServerPlayer player, Identifier research": 1
+  },
+  "grow(long)": {
+   "int amount": 2
+  },
+  "handle(String)": {
+   "byte[] payload, RegistryAccess registryAccess": 1
+  },
+  "handleExplosion(DamageSource,float,CallbackInfoReturnable)": {
+   "ServerLevel level, DamageSource src, float dmg, CallbackInfoReturnable<Boolean> ci": 1
+  },
+  "handleUpdateTag(CompoundTag,Provider)": {
+   "ValueInput input": 27
+  },
+  "hasClickedOutside(double,double,int,int,int)": {
+   "double mouseX, double mouseY, int left, int top": 2
+  },
+  "hiss(Level,BlockPos,RandomSource,float)": {
+   "Level level, double x, double y, double z, float volume, RandomSource random": 1
+  },
+  "incrementOpeners(Player,Level,BlockPos,BlockState)": {
+   "LivingEntity livingEntity, Level level, BlockPos pos, BlockState state, double containerInteractionRange": 2
+  },
+  "init(Level,MultiblockManager,Structure)": {
+   "BlockGetter world, MultiblockManager<T> manager, MultiblockType<T> multiblockType, Structure structure": 1
+  },
+  "input(IExtendedFluidTank,IContentsListener,int,int)": {
+   "IFluidTank fluidTank, @Nullable IContentsListener listener, int x, int y": 1
+  },
+  "insert(BlockEntity,BlockPos,TransitRequest,EnumColor,boolean,int)": {
+   "@Nullable BlockEntity outputter, BlockPos outputterPos, TransitRequest request, @Nullable EnumColor color, int min, @Nullable TransactionContext transaction": 1
+  },
+  "insert(Context,AEFluidKey,long,Actionable)": {
+   "ResourceHandler<FluidResource> context, AEFluidKey what, long amount, Actionable mode": 1
+  },
+  "insert(Holder,int,Direction,boolean)": {
+   "Holder<IAspect> aspect, int amount": 1
+  },
+  "insertItem(ItemStack,boolean,boolean)": {
+   "ItemStack stack, TransactionContext tx, boolean insertIntoAnyEmpty": 1
+  },
+  "insertStack(IItemHandler,ItemStack,boolean)": {
+   "@Nullable ResourceHandler<ItemResource> handler, ItemStack stack, boolean simulate": 1
+  },
+  "invalidate(Level)": {
+   "LevelReader world": 1
+  },
+  "inventoryTick(ItemStack,Level,Entity,int,boolean)": {
+   "ItemStack stack, ServerLevel level, Entity entity, @Nullable EquipmentSlot slot": 17,
+   "ItemStack stack, ServerLevel level, Entity entity, EquipmentSlot itemSlot": 1,
+   "ItemStack stack, ServerLevel level, Entity entity, EquipmentSlot slot": 9
+  },
+  "invisible(Block)": {
+   "BlockModelGenerators blockModels, Block block": 1
+  },
+  "isAllowed(ItemStack)": {
+   "ItemResource resource": 4
+  },
+  "isCompatible(ResourceLocation)": {
+   "Identifier otherKey": 1
+  },
+  "isEmpty(ChemicalStack)": {
+   "@Nullable TypedInstance<Chemical> input": 1
+  },
+  "isEmpty(FluidStack)": {
+   "@Nullable TypedInstance<Fluid> input": 1
+  },
+  "isEmpty(IItemHandler,int,int)": {
+   "ResourceHandler<ItemResource> source, int firstSlot, int lastSlot": 1
+  },
+  "isEmpty(ItemStack)": {
+   "@Nullable TypedInstance<Item> input": 1
+  },
+  "isFree(LevelSimulatedReader,BlockPos)": {
+   "WorldGenLevel level, BlockPos pos": 2
+  },
+  "isInvulnerableTo(DamageSource)": {
+   "ServerLevel level, DamageSource source": 13
+  },
+  "isSolid(BlockGetter,BlockPos)": {
+   "": 1
+  },
+  "isValid(ChemicalChemicalToChemicalRecipe,ChemicalStack,ChemicalStack)": {
+   "ChemicalChemicalToChemicalRecipe recipe, ChemicalResource leftInput, ChemicalResource rightInput": 1
+  },
+  "isValidClickButton(int)": {
+   "MouseButtonInfo buttonInfo": 8
+  },
+  "isValidIngredient(Level,ItemStack)": {
+   "Level world, ItemResource itemType": 1
+  },
+  "isValidInput(ItemStack)": {
+   "ItemResource itemType": 1
+  },
+  "isValidTarget(ResourceLocation)": {
+   "Identifier tag": 1
+  },
+  "item(ResourceLocation,ItemLike)": {
+   "Identifier research, ItemLike item": 1
+  },
+  "items(GameTestHelper,Direction)": {
+   "GameTestHelper helper, BlockPos pos, Direction side": 1
+  },
+  "iterate(Map<GlobalPos,Transmitter<?,?,?>>,BlockPos)": {
+   "Long2ObjectMap<Transmitter<?, ?, ?>> orphanTransmitters, BlockPos from": 1
+  },
+  "iterator()": {
+   "AEKey2LongMap records": 1
+  },
+  "key(LivingEntity)": {
+   "HumanoidRenderState state": 1
+  },
+  "key(ResourceLocation)": {
+   "Identifier id": 1
+  },
+  "keyPressed(int,GuiEventListener)": {
+   "KeyEvent event, @Nullable GuiEventListener focused": 1
+  },
+  "keyPressed(int,int,int)": {
+   "KeyEvent event": 21
+  },
+  "keyReleased(int,int,int)": {
+   "KeyEvent event": 1
+  },
+  "kill(Level)": {
+   "ServerLevel world": 2
+  },
+  "killedEntity(ServerLevel,LivingEntity)": {
+   "ServerLevel level, LivingEntity entity, DamageSource source": 1
+  },
+  "layer(Mode)": {
+   "boolean sorted, RenderPipeline pipeline": 1
+  },
+  "limitSize(long)": {
+   "int amount": 1
+  },
+  "line(GuiGraphics,Font,int,Component)": {
+   "GuiGraphicsExtractor guiGraphics, net.minecraft.client.gui.Font font, int index, Component text": 1
+  },
+  "links(GuiGraphics,Placed)": {
+   "GuiGraphicsExtractor graphics, SpellTreeLayout.Placed node": 1
+  },
+  "load(CompoundTag)": {
+   "ValueInput in": 2,
+   "ValueInput tag": 1
+  },
+  "load(CompoundTag,List,Provider)": {
+   "ValueInput input, List<GolemAccessory> worn": 1
+  },
+  "load(CompoundTag,Provider)": {
+   "ValueInput in": 1,
+   "ValueInput input": 2
+  },
+  "load(IItemHandler)": {
+   "ResourceHandler<ItemResource> inventory": 1
+  },
+  "load(MinecraftServer,CompoundTag)": {
+   "PlayerRegistryData data": 1
+  },
+  "load(Provider,CompoundTag)": {
+   "RegistryAccess registries, CompoundTag tag": 1,
+   "ValueInput input": 6
+  },
+  "load(ResourceManager,ResourceLocation)": {
+   "ResourceManager resources, Identifier location": 1
+  },
+  "loadAdditional(CompoundTag,Provider)": {
+   "ValueInput in": 9,
+   "ValueInput input": 75,
+   "ValueInput tag": 38
+  },
+  "loadData(CompoundTag)": {
+   "ValueInput in": 1
+  },
+  "log(Block,Block)": {
+   "BlockModelGenerators blockModels, Block block, Block wood": 1
+  },
+  "main(String[])": {
+   "": 1
+  },
+  "makeBoundingBox()": {
+   "Vec3 position": 2
+  },
+  "matches(ItemStack)": {
+   "DataComponentGetter stack": 2
+  },
+  "material(ConnectedBakeContext,ResourceLocation)": {
+   "ModelBaker baker, Identifier texture": 1
+  },
+  "mouseClicked(double,double,int)": {
+   "MouseButtonEvent event, boolean doubleClick": 10,
+   "MouseButtonEvent event, boolean doubleClicked": 1,
+   "MouseButtonEvent event, boolean dragging": 12,
+   "MouseButtonEvent event, boolean isDoubleClick": 10
+  },
+  "mouseDragged(double,double,int,double,double)": {
+   "MouseButtonEvent event, double dragX, double dragY": 2,
+   "MouseButtonEvent event, double mouseXOld, double mouseYOld": 1
+  },
+  "mouseReleased(double,double,int)": {
+   "MouseButtonEvent event": 9
+  },
+  "multiply(long)": {
+   "int amount": 1
+  },
+  "neighborChanged(BlockState,Level,BlockPos,Block,BlockPos,boolean)": {
+   "BlockState state, Level level, BlockPos pos, Block block, @javax.annotation.Nullable Orientation fromPos, boolean isMoving": 2,
+   "BlockState state, Level level, BlockPos pos, Block neighborBlock, @javax.annotation.Nullable Orientation neighborPos, boolean movedByPiston": 1
+  },
+  "of(ChemicalIngredient,long)": {
+   "ChemicalIngredient ingredient, int amount": 1
+  },
+  "of(Map<ResourceLocation,Integer>,int)": {
+   "Map<Identifier, Integer> pool, int completedNotes": 1
+  },
+  "of(ResourceLocation)": {
+   "Identifier id": 1
+  },
+  "of(ResourceLocation,Component,HUDColor)": {
+   "Identifier icon, Component text, HUDColor color": 1
+  },
+  "onBlockExploded(BlockState,Level,BlockPos,Explosion)": {
+   "BlockState state, ServerLevel level, BlockPos pos, Explosion explosion": 1,
+   "BlockState state, ServerLevel world, BlockPos pos, Explosion explosion": 1
+  },
+  "onBreak(BreakEvent)": {
+   "BreakBlockEvent event": 2
+  },
+  "onClick(double,double,int)": {
+   "MouseButtonEvent event, boolean doubleClick": 1,
+   "MouseButtonEvent event, boolean isDoubleClick": 31
+  },
+  "onContentsChanged()": {
+   "double originalState": 1,
+   "int index, FluidStack previousContents": 3,
+   "long originalState": 1
+  },
+  "onContentsChanged(int)": {
+   "int index, ItemStack previousContents": 19,
+   "int slot, ItemStack previousContents": 1
+  },
+  "onContentsChanged(int,ItemStack,ItemStack)": {
+   "int index, ItemStack previousContents": 2
+  },
+  "onCraftedBy(ItemStack,Level,Player)": {
+   "ItemStack itemStack, Player player": 1
+  },
+  "onCreated(Level)": {
+   "Level world, TransactionContext transaction": 6
+  },
+  "onDataPacket(Connection,ClientboundBlockEntityDataPacket,Provider)": {
+   "Connection connection, ValueInput in": 1,
+   "Connection net, ValueInput in": 3
+  },
+  "onDrag(double,double,double,double)": {
+   "MouseButtonEvent event, double deltaX, double deltaY": 7,
+   "MouseButtonEvent event, double dx, double dy": 1
+  },
+  "onExplosionHit(BlockState,Level,BlockPos,Explosion,BiConsumer<ItemStack,BlockPos>)": {
+   "BlockState state, ServerLevel level, BlockPos pos, Explosion explosion, BiConsumer<ItemStack, BlockPos> dropConsumer": 1
+  },
+  "onItemUse(IModule,UseOnContext)": {
+   "IModule<MODULE> module, UseOnContext context, TransactionContext transaction": 1,
+   "IModule<ModuleFarmingUnit> module, UseOnContext context, TransactionContext transaction": 1
+  },
+  "onNeighborChange(Block,BlockPos)": {
+   "LevelReader level, BlockPos neighborPos": 5
+  },
+  "onNeighborChange(Level,Block,BlockPos)": {
+   "LevelReader level": 1
+  },
+  "onPress()": {
+   "InputWithModifiers input": 4
+  },
+  "onRegisterAdditionalModels(RegisterAdditional)": {
+   "ModelEvent.RegisterStandalone event": 1
+  },
+  "onRegisterReloadListeners(RegisterClientReloadListenersEvent)": {
+   "AddClientReloadListenersEvent event": 1
+  },
+  "onRelease(double,double)": {
+   "MouseButtonEvent event": 4
+  },
+  "open(Player,MenuHostLocator,boolean)": {
+   "ServerPlayer player, MenuHostLocator locator, boolean fromSubMenu": 1
+  },
+  "orb(Mob,ServerLevel,LivingEntity)": {
+   "Mob caster, ServerLevel level, LivingEntity target, float distanceFactor": 1
+  },
+  "origin(MinecraftServer,Optional,boolean)": {
+   "MinecraftServer server, Optional<MazeRecord> record": 1
+  },
+  "parse(ResourceLocation)": {
+   "Identifier rl": 1
+  },
+  "passes(Player,ResourceLocation)": {
+   "Player player, Identifier research": 1
+  },
+  "perform(int,boolean)": {
+   "int amountOffered, TransactionContext transaction": 3
+  },
+  "perform(long,boolean)": {
+   "long amountOffered, TransactionContext transaction": 4
+  },
+  "pickupBlock(Player,LevelAccessor,BlockPos,BlockState)": {
+   "@Nullable LivingEntity owner, LevelAccessor world, BlockPos pos, BlockState state": 5,
+   "@Nullable LivingEntity user, LevelAccessor level, BlockPos pos, BlockState state": 1
+  },
+  "place(SealPos,ResourceLocation,SealType,UUID)": {
+   "SealPos pos, Identifier typeId, SealType type, UUID owner": 1
+  },
+  "place(ServerLevel,SealPos,ResourceLocation,SealType,Player)": {
+   "ServerLevel level, SealPos pos, Identifier typeId, SealType type, Player player": 1
+  },
+  "play(ClientboundSpellFxPayload,Vec3,int)": {
+   "ClientboundSpellFxPayload payload": 1
+  },
+  "point(ResourceLocation)": {
+   "Identifier id": 1
+  },
+  "prepare(ServerPlayer,ResourceLocation)": {
+   "ServerPlayer player, Identifier research": 1
+  },
+  "process(long)": {
+   "int operations": 1
+  },
+  "propagatesSkylightDown(BlockGetter,BlockPos)": {
+   "": 1
+  },
+  "propagatesSkylightDown(BlockState,BlockGetter,BlockPos)": {
+   "BlockState state": 18
+  },
+  "pull(Direction)": {
+   "ServerLevel level, BlockPos pos, Direction facing, Holder<IAspect> aspect": 1
+  },
+  "pull(Entity)": {
+   "LivingEntity owner": 1
+  },
+  "put(Map<Item,ResourceLocation>,ItemStack,ResourceLocation)": {
+   "Map<Item, Identifier> map, ItemStack stack, Identifier entryId": 1
+  },
+  "put(Object,ResourceLocation)": {
+   "Object recipe, Identifier id": 1
+  },
+  "randomTick(Level,BlockPos,FluidState,RandomSource)": {
+   "ServerLevel level, BlockPos pos, FluidState fluidState, RandomSource random": 1
+  },
+  "read(CompoundTag)": {
+   "ValueInput input": 1
+  },
+  "read(CompoundTag,Provider)": {
+   "ValueInput input": 2
+  },
+  "read(ItemStack,Provider)": {
+   "ItemStack stack": 1
+  },
+  "read(Provider,CompoundTag)": {
+   "ValueInput input": 6
+  },
+  "read(ResourceLocation)": {
+   "Identifier id": 1
+  },
+  "readAdditionalSaveData(CompoundTag)": {
+   "ValueInput input": 27,
+   "ValueInput tag": 13
+  },
+  "readFromNBT(CompoundTag)": {
+   "ValueInput input": 1
+  },
+  "readFromNBT(CompoundTag,Provider)": {
+   "ValueInput extra": 7,
+   "ValueInput input": 24
+  },
+  "readFromNBT(CompoundTag,String,Provider)": {
+   "ValueInput input, String name": 2,
+   "ValueInput input, String subtag": 2
+  },
+  "readStructure(CompoundTag)": {
+   "ValueInput in": 1
+  },
+  "readTag(Provider,CompoundTag)": {
+   "ValueInput input": 1
+  },
+  "receiveEnergy(long)": {
+   "int energy": 1
+  },
+  "references(IResearchEntry,ResourceLocation)": {
+   "IResearchEntry examined, Identifier completed": 1
+  },
+  "refresh(boolean)": {
+   "": 1
+  },
+  "register(BiConsumer<ResourceLocation,Supplier)": {
+   "ItemModelGenerators itemModels": 2
+  },
+  "register(Block,Block,int)": {
+   "RegisterColorHandlersEvent.BlockTintSources event, Block block, int rgb": 1
+  },
+  "register(Consumer)": {
+   "BlockModelGenerators blockModels": 2
+  },
+  "register(ResourceLocation,Condition,Component)": {
+   "Identifier entry, Condition condition, @Nullable Component lockedMessage": 1
+  },
+  "register(ResourceLocation,Function<ResourceLocation,DATA>)": {
+   "Identifier rl, Function<Identifier, DATA> creator": 1
+  },
+  "registerModel(ItemLike,ResourceLocation)": {
+   "ItemLike itemLike, Identifier model": 1
+  },
+  "registerModels(BlockModelGenerators)": {
+   "BlockModelGenerators blockModels, ItemModelGenerators itemModels": 1
+  },
+  "registerReloadListener(RegisterClientReloadListenersEvent)": {
+   "AddClientReloadListenersEvent event": 1
+  },
+  "registerShader(RegisterShadersEvent,ResourceLocation,VertexFormat,ShaderTracker)": {
+   "RegisterShadersEvent event, Identifier shaderLocation, VertexFormat vertexFormat, ShaderTracker tracker": 1
+  },
+  "registerSimple(ResourceLocation,ResourceKey,Codec)": {
+   "Identifier name, ResourceKey<Registry<R>> registryKey, Codec<T> codec": 1
+  },
+  "remove(HashedItem,long,Action)": {
+   "ItemResource type, long amount, TransactionContext transaction": 1
+  },
+  "remove(Level,Structure)": {
+   "LevelReader world, Structure oldStructure": 4
+  },
+  "remove(ResourceLocation)": {
+   "Identifier id": 1
+  },
+  "removeComponentsFromTag(CompoundTag)": {
+   "ValueOutput output": 10
+  },
+  "render(EmiRecipe,EmiCraftContext,List,GuiGraphics)": {
+   "EmiRecipe recipe, EmiCraftContext<CONTAINER> context, List<Widget> widgets, GuiGraphicsExtractor graphics": 1
+  },
+  "render(GuiGraphics,AspectInstance)": {
+   "GuiGraphicsExtractor guiGraphics, AspectInstance ingredient": 1
+  },
+  "render(GuiGraphics,ChemicalStack)": {
+   "GuiGraphicsExtractor guiGraphics, ChemicalStack stack": 1
+  },
+  "render(GuiGraphics,DeltaTracker)": {
+   "GuiGraphicsExtractor graphics, DeltaTracker delta": 4,
+   "GuiGraphicsExtractor graphics, DeltaTracker deltaTracker": 7,
+   "GuiGraphicsExtractor gui, DeltaTracker tracker": 1
+  },
+  "render(GuiGraphics,FocalLayout,int,float,int,int)": {
+   "GuiGraphicsExtractor graphics, FocalLayout layout, int top, float inscription, int mouseX, int mouseY": 1
+  },
+  "render(GuiGraphics,FocalLayout,int,int)": {
+   "GuiGraphicsExtractor graphics, FocalLayout layout, int mouseX, int mouseY": 3
+  },
+  "render(GuiGraphics,Font,ItemStack,int,int)": {
+   "GuiGraphicsExtractor guiGraphics, Font font, ItemStack stack, int xOffset, int yOffset": 4
+  },
+  "render(GuiGraphics,Font,List,int,int)": {
+   "GuiGraphicsExtractor graphics, Font font, List<TooltipLine> lines, int x, int y": 1
+  },
+  "render(GuiGraphics,float)": {
+   "GuiGraphicsExtractor guiGraphics, float partialTicks": 1
+  },
+  "render(GuiGraphics,int,int)": {
+   "GuiGraphicsExtractor guiGraphics, int x, int y": 2
+  },
+  "render(GuiGraphics,int,int,DeltaTracker)": {
+   "GuiGraphicsExtractor guiGraphics, int x, int y, DeltaTracker delta": 1
+  },
+  "render(GuiGraphics,int,int,float)": {
+   "GuiGraphicsExtractor guiGraphics, int mouseX, int mouseY, float delta": 1,
+   "GuiGraphicsExtractor guiGraphics, int mouseX, int mouseY, float partialTick": 6
+  },
+  "render(GuiGraphics,int,int,float,int)": {
+   "GuiGraphicsExtractor graphics, int x, int y, float delta, int flags": 1
+  },
+  "render(GuiTextField,GuiGraphics)": {
+   "GuiTextField field, GuiGraphicsExtractor guiGraphics": 1
+  },
+  "render(Screen,EmiIngredient,GuiGraphics,int,int,float)": {
+   "Screen screen, EmiIngredient dragged, GuiGraphicsExtractor graphics, int mouseX, int mouseY, float delta": 1
+  },
+  "renderBackground(GuiGraphics,int,int)": {
+   "GuiGraphicsExtractor guiGraphics, int mouseX, int mouseY": 3
+  },
+  "renderBorder(GuiGraphics,int,int,int,int,int)": {
+   "GuiGraphicsExtractor guiGraphics, int x, int y, int boxWidth, int boxHeight, int color": 1
+  },
+  "renderContents(GuiGraphics)": {
+   "GuiGraphicsExtractor guiGraphics": 1
+  },
+  "renderHeart(GuiGraphics,int,int,ResourceLocation)": {
+   "GuiGraphicsExtractor guiGraphics, int x, int y, Identifier heartSprite": 1
+  },
+  "renderIcon(ResourceLocation)": {
+   "Identifier icon": 1
+  },
+  "renderItem(GuiGraphics,ItemStack,int,int,float,Font,String,boolean)": {
+   "GuiGraphicsExtractor guiGraphics, ItemStack stack, int xAxis, int yAxis, float scale, Font font, @Nullable String text, boolean overlay": 1
+  },
+  "renderOnboardingTooltips(GuiGraphics,int,int)": {
+   "GuiGraphicsExtractor guiGraphics, int mouseX, int mouseY": 1
+  },
+  "renderOverlay(GuiGraphics,int,int)": {
+   "GuiGraphicsExtractor graphics, int mouseX, int mouseY": 1
+  },
+  "renderOverlay(Minecraft,Player,PoseStack)": {
+   "Minecraft minecraft, MultiBufferSource bufferSource": 1
+  },
+  "renderOverlay(ResourceLocation)": {
+   "Identifier renderOverlay": 1
+  },
+  "renderSlot(GuiGraphics,IScrollableSlot,int,int)": {
+   "GuiGraphicsExtractor guiGraphics, IScrollableSlot slot, int slotX, int slotY": 1
+  },
+  "renderToolTip(GuiGraphics,int,int)": {
+   "GuiGraphicsExtractor guiGraphics, int mouseX, int mouseY": 3
+  },
+  "renderType(ResourceLocation,boolean,int)": {
+   "Identifier texture, boolean xray, int color": 1
+  },
+  "renderWidget(GuiGraphics,int,int,float)": {
+   "GuiGraphicsExtractor guiGraphics, int mouseX, int mouseY, float partialTicks": 4
+  },
+  "replace(ServerLevel,Mob,Replacement)": {
+   "ServerLevel level, Mob legacy, EntityType<? extends Mob> current": 1
+  },
+  "resolve(Function<ResourceLocation,UnbakedModel>,IGeometryBakingContext,ResourceLocation)": {
+   "Function<Identifier, UnbakedModel> modelGetter, IGeometryBakingContext context, Identifier modelName": 1
+  },
+  "resolve(MinecraftServer,PortalLink,boolean)": {
+   "MinecraftServer server, PortalLink link": 1
+  },
+  "resolve(Model,ResourceLocation)": {
+   "Model<?> model, Identifier baseTexture": 1
+  },
+  "resolve(ResourceLocation)": {
+   "Identifier style": 1
+  },
+  "resolveParents(Function<ResourceLocation,UnbakedModel>,IGeometryBakingContext)": {
+   "Function<Identifier, UnbakedModel> modelGetter, IGeometryBakingContext context": 1
+  },
+  "revoke(ServerPlayer,ResourceLocation)": {
+   "ServerPlayer player, Identifier research": 1
+  },
+  "rotate(BlockState,Rotation)": {
+   "BlockState state, LevelAccessor level, BlockPos pos, Rotation rotation": 1
+  },
+  "run()": {
+   "Level world": 1
+  },
+  "runUpdate(TILE)": {
+   "LevelReader level": 1
+  },
+  "sample(LivingEntity,float,float,float)": {
+   "HumanoidRenderState state": 1
+  },
+  "save(CompoundTag)": {
+   "ValueOutput out": 1
+  },
+  "save(CompoundTag,CarrierPayload,Provider)": {
+   "ValueOutput output, @Nullable CarrierPayload payload": 1
+  },
+  "save(CompoundTag,Direction)": {
+   "ValueOutput out, @Nullable Direction face": 1
+  },
+  "save(CompoundTag,List,Provider)": {
+   "ValueOutput output, List<ItemStack> loot": 1
+  },
+  "save(CompoundTag,Provider)": {
+   "ValueOutput output": 3
+  },
+  "save(CompoundTag,UUID,int)": {
+   "ValueOutput tag, @Nullable UUID ownerUUID, int lifetime": 1
+  },
+  "save(Provider)": {
+   "RegistryAccess registries": 1,
+   "ValueOutput out": 1
+  },
+  "save(Provider,CompoundTag)": {
+   "ValueOutput output": 6
+  },
+  "save(RecipeOutput,ResourceLocation)": {
+   "RecipeOutput consumer, Identifier id": 2,
+   "RecipeOutput output, ResourceKey<Recipe<?>> id": 11,
+   "RecipeOutput output, ResourceKey<Recipe<?>> key": 3
+  },
+  "saveAdditional(CompoundTag,Provider)": {
+   "ValueOutput data": 24,
+   "ValueOutput output": 76,
+   "ValueOutput tag": 38
+  },
+  "saveData(CompoundTag)": {
+   "ValueOutput out": 1
+  },
+  "saveData(CompoundTag,Provider)": {
+   "ValueOutput out": 1
+  },
+  "scale(AbstractTaintSeed,PoseStack,float)": {
+   "TaintSeedRenderState state, PoseStack poseStack": 1
+  },
+  "scale(AbstractTaintacle,PoseStack,float)": {
+   "TaintacleRenderState state, PoseStack poseStack": 1
+  },
+  "scale(EntityBabyCreeper,PoseStack,float)": {
+   "CreeperRenderState state, PoseStack poseStack": 1
+  },
+  "scale(EntityEldritchHierophant,PoseStack,float)": {
+   "HierophantRenderState state, PoseStack pose": 1
+  },
+  "scale(EntityFireBat,PoseStack,float)": {
+   "BatRenderState state, PoseStack poseStack": 1
+  },
+  "scale(EntityMindSpider,PoseStack,float)": {
+   "MindSpiderRenderState state, PoseStack poseStack": 1
+  },
+  "scale(EntityTaintCrawler,PoseStack,float)": {
+   "LivingEntityRenderState renderState, PoseStack poseStack": 1
+  },
+  "scale(SpellBat,PoseStack,float)": {
+   "SpellBatRenderState state, PoseStack poseStack": 1
+  },
+  "scale(T,PoseStack,float)": {
+   "S state, PoseStack poseStack": 1
+  },
+  "scale(ThaumicSlime,PoseStack,float)": {
+   "SlimeRenderState state, PoseStack poseStack": 1
+  },
+  "scan(RecipeManager,Provider)": {
+   "RecipeManager recipes": 1
+  },
+  "serialize(Provider)": {
+   "ValueOutput ejectorOutput": 1,
+   "ValueOutput securityOutput": 1
+  },
+  "set(double,double)": {
+   "double mouseX": 1
+  },
+  "setAmount(long)": {
+   "int amount": 3
+  },
+  "setContents(CompoundTag)": {
+   "ContainerContents contents": 1,
+   "UUID storageId, ContainerContents contents": 1
+  },
+  "setCount()": {
+   "GuiTextField text": 1
+  },
+  "setFilter(ResourceLocation)": {
+   "@Nullable Identifier location": 1
+  },
+  "setKey(ResourceLocation)": {
+   "Identifier key": 1
+  },
+  "setMode(ItemStack,Player,MODE)": {
+   "ItemAccess itemAccess, Player player, MODE mode, @Nullable TransactionContext transaction": 1
+  },
+  "setMode(ItemStack,Player,RadialData,M)": {
+   "ItemAccess itemAccess, Player player, RadialData<M> radialData, M mode, @Nullable TransactionContext transaction": 2
+  },
+  "setMode(Player,ItemStack,IGenericRadialModeItem,RadialData)": {
+   "Player player, ItemAccess itemAccess, IGenericRadialModeItem item, RadialData<MODE> radialData": 1
+  },
+  "setOwnerUUID(UUID)": {
+   "@Nullable UUID owner, @Nullable TransactionContext transaction": 2,
+   "@Nullable UUID uuid, @Nullable TransactionContext transaction": 1
+  },
+  "setPosition(ResourceLocation,Vec2)": {
+   "Identifier element, Vec2 point": 1
+  },
+  "setRecipeUsed(ResourceLocation)": {
+   "ResourceKey<Recipe<?>> recipeId": 1
+  },
+  "setText()": {
+   "GuiTextField text": 3
+  },
+  "setupAnim(EntityBabyEnderman,float,float,float,float,float)": {
+   "EndermanRenderState state": 1
+  },
+  "setupAnim(GolemRenderState)": {
+   "CopperGolemRenderState renderState": 1
+  },
+  "setupAnim(boolean,float)": {
+   "BannerRenderState state": 1
+  },
+  "setupAnim(float,float)": {
+   "JarBrainRenderState state": 1
+  },
+  "shouldDisplayFluidOverlay(BlockAndTintGetter,BlockPos,FluidState)": {
+   "BlockAndLightGetter level, BlockPos pos, FluidState fluidState": 1
+  },
+  "shouldDisplayFluidOverlay(BlockState,BlockAndTintGetter,BlockPos,FluidState)": {
+   "BlockState state, BlockAndLightGetter world, BlockPos pos, FluidState fluidState": 2
+  },
+  "shouldDropLoot()": {
+   "ServerLevel level": 1
+  },
+  "shouldRenderOffScreen(AraVitaeTile)": {
+   "": 1
+  },
+  "shouldRenderOffScreen(BlockEntityAdvancedAlchemicalFurnace)": {
+   "": 1
+  },
+  "shouldRenderOffScreen(BlockEntityArcaneBore)": {
+   "": 1
+  },
+  "shouldRenderOffScreen(BlockEntityBanner)": {
+   "": 1
+  },
+  "shouldRenderOffScreen(BlockEntityDioptra)": {
+   "": 1
+  },
+  "shouldRenderOffScreen(BlockEntityEldritchLock)": {
+   "": 1
+  },
+  "shouldRenderOffScreen(BlockEntityEldritchObelisk)": {
+   "": 1
+  },
+  "shouldRenderOffScreen(BlockEntityEldritchPortal)": {
+   "": 1
+  },
+  "shouldRenderOffScreen(BlockEntityGolemBuilder)": {
+   "": 1
+  },
+  "shouldRenderOffScreen(BlockEntityNode)": {
+   "": 1
+  },
+  "shouldRenderOffScreen(BlockEntityNodeStabilizer)": {
+   "": 1
+  },
+  "shouldRenderOffScreen(BlockEntityRechargePedestal)": {
+   "": 1
+  },
+  "shouldRenderOffScreen(BlockEntityResearchTable)": {
+   "": 1
+  },
+  "shouldRenderOffScreen(BlockEntityVisRelay)": {
+   "": 1
+  },
+  "shouldRenderOffScreen(ControllerBlockEntity)": {
+   "": 1
+  },
+  "shouldRenderOffScreen(MasterRitualStoneBlockEntity)": {
+   "": 1
+  },
+  "shouldRenderOffScreen(TILE)": {
+   "": 1
+  },
+  "shouldRenderOffScreen(TileEntityDigitalMiner)": {
+   "": 1
+  },
+  "shouldRenderOffScreen(TileEntityDimensionalStabilizer)": {
+   "": 1
+  },
+  "shouldRenderOffScreen(TileEntityTeleporter)": {
+   "": 1
+  },
+  "shouldRenderOffScreen(TileEntityTurbineRotor)": {
+   "": 1
+  },
+  "shouldRenderOffScreen(TileEntityWindGenerator)": {
+   "": 1
+  },
+  "shrink(long)": {
+   "int amount": 2
+  },
+  "simulate()": {
+   "TransactionContext transaction": 3
+  },
+  "slotClicked(Slot,int)": {
+   "Slot slot, MouseButtonEvent event, boolean doubleClick": 1
+  },
+  "slotClicked(Slot,int,int,ClickType)": {
+   "Slot slot, int slotId, int button, ContainerInput containerInput": 1
+  },
+  "smelting(ItemStackIngredient,ItemStack)": {
+   "ItemStackIngredient input, ItemStackTemplate output": 1
+  },
+  "snapshot(TankBlockEntity,Provider)": {
+   "TankBlockEntity primary": 1
+  },
+  "sourceEntity(int)": {
+   "@Nullable Entity entity": 1
+  },
+  "span(int,int)": {
+   "BlockPos size, Axis faceAxis, Axis axis": 1
+  },
+  "spawn(GameTestHelper,EntityType,MobSpawnType)": {
+   "GameTestHelper helper, EntityType<? extends Mob> type, EntitySpawnReason reason": 1
+  },
+  "spawn(ParticleOptions,double,double,double,double,double,double)": {
+   "RandomSource random, int tint, float alpha": 1
+  },
+  "spawn(Vec3,Vec3,int,int,float,int,double)": {
+   "double sx, double sy, double sz, double tx, double ty, double tz, int color, int count, float scale, int extend, double my": 1
+  },
+  "split(long)": {
+   "int amount": 1
+  },
+  "spread(ServerLevel,BlockWorkQueues,SwapperTask)": {
+   "ServerLevel level, SwapperTask task, List<SwapperTask> queue": 1
+  },
+  "sprites(ResourceLocation)": {
+   "Identifier directory": 1
+  },
+  "stairs(Block,ResourceLocation,ResourceLocation,ResourceLocation)": {
+   "BlockModelGenerators blockModels, Block block, Material bottom, Material top, Material side": 1
+  },
+  "startOpen(Player)": {
+   "ContainerUser containerUser": 1
+  },
+  "startRiding(Entity,boolean)": {
+   "Entity vehicle, boolean force, boolean sendEventAndTriggers": 1
+  },
+  "step(Holder,int)": {
+   "Holder<SentientUpgrade> upgrade, int direction, boolean jump": 1
+  },
+  "store(IEssentiaConduit,AspectInstance)": {
+   "IEssentiaTransport container, AspectInstance contents": 1
+  },
+  "swing(RandomSource)": {
+   "int budget, RandomSource random": 1
+  },
+  "sync(FissionReactorMultiblockData)": {
+   "FissionReactorMultiblockData data, TransactionContext transaction": 1
+  },
+  "sync(FusionReactorMultiblockData)": {
+   "FusionReactorMultiblockData data, TransactionContext transaction": 1
+  },
+  "sync(SPSMultiblockData)": {
+   "SPSMultiblockData data, TransactionContext transaction": 1
+  },
+  "sync(TankMultiblockData)": {
+   "TankMultiblockData data, TransactionContext transaction": 1
+  },
+  "sync(TurbineMultiblockData)": {
+   "TurbineMultiblockData data, TransactionContext transaction": 1
+  },
+  "tag(String)": {
+   "String tagName, ItemResource toCheck": 1
+  },
+  "tags(Function,TagAppender)": {
+   "Function<TagKey<DamageType>, TagAppender<ResourceKey<DamageType>, DamageType>> setter": 1,
+   "Function<TagKey<SentientUpgrade>, TagAppender<ResourceKey<SentientUpgrade>, SentientUpgrade>> adder": 1
+  },
+  "target(ResourceLocation)": {
+   "Identifier landmark": 1
+  },
+  "teleport(TeleporterFrequency,TeleportInfo)": {
+   "TeleporterFrequency frequency, TeleportInfo teleportInfo, TransactionContext transaction": 1
+  },
+  "text(GuiGraphics,Font,Component,int,int,int)": {
+   "GuiGraphicsExtractor graphics, Font font, Component text, int x, int y, int color": 1
+  },
+  "texture(ResourceLocation)": {
+   "Identifier texture": 1
+  },
+  "texture(TTMeshPart,ResourceLocation)": {
+   "TTMeshPart part, Identifier fallback": 1
+  },
+  "tick(BlockEntityNode,ServerLevel,BlockPos,int,RandomSource)": {
+   "BlockEntityNode node, ServerLevel level, BlockPos pos, RandomSource random": 1
+  },
+  "tick(IModule,ItemStack,Player)": {
+   "IModule<ModuleLocomotiveBoostingUnit> module, ItemAccess itemAccess, Player player, TransactionContext transaction": 1
+  },
+  "tick(IModuleContainer,ItemStack,Player)": {
+   "ItemAccess itemAccess, Player player, TransactionContext transaction": 1
+  },
+  "tick(Level)": {
+   "ServerLevel world": 8
+  },
+  "tick(Level,BlockPos,FluidState)": {
+   "ServerLevel level, BlockPos pos, BlockState blockState, FluidState fluidState": 1
+  },
+  "tick(TILE,boolean)": {
+   "Level level, TILE tile, boolean tryValidate": 1
+  },
+  "tickChunk(ServerLevel,LevelChunk,DustTriggerSwapQueue,int)": {
+   "ServerLevel level, LevelChunk chunk, DustTriggerSwapQueue queue": 1
+  },
+  "tickClient()": {
+   "Level level": 1
+  },
+  "tickClient(IModule,IModuleContainer,ItemStack,Player)": {
+   "IModule<MODULE> module, ItemAccess itemAccess, Player player, TransactionContext transaction": 1,
+   "IModule<ModuleGravitationalModulatingUnit> module, ItemAccess itemAccess, Player player, TransactionContext transaction": 1
+  },
+  "tickServer()": {
+   "@Nullable TransactionContext transaction": 1,
+   "ServerLevel level, @Nullable TransactionContext transaction": 1
+  },
+  "tickServer(IModule,IModuleContainer,ItemStack,Player)": {
+   "IModule<ModuleGeothermalGeneratorUnit> module, ItemAccess itemAccess, Player player, TransactionContext transaction": 1,
+   "IModule<ModuleSolarRechargingUnit> module, ItemAccess itemAccess, Player player, TransactionContext transaction": 1
+  },
+  "transform(MutableQuadView)": {
+   "MutableQuad quad": 5
+  },
+  "translate(HumanoidModel,PoseStack,LivingEntity)": {
+   "HumanoidModel<STATE> baseModel, PoseStack poseStack, STATE state": 1
+  },
+  "trigger(ServerPlayer,EntityType)": {
+   "ServerPlayer player, Holder<EntityType<?>> experimentedUpon": 1
+  },
+  "uniform(ResourceLocation,int)": {
+   "Identifier texture, int width": 1
+  },
+  "unlock(ServerPlayer,ResourceLocation)": {
+   "ServerPlayer player, Identifier id": 1
+  },
+  "update(BlockEntity)": {
+   "Level level, BlockEntity tile": 4
+  },
+  "use(int)": {
+   "int amount, @Nullable TransactionContext transaction": 1
+  },
+  "validate(IMultiblockBase,Long2ObjectMap)": {
+   "Level level, IMultiblockBase node, Long2ObjectMap<ChunkAccess> chunkMap": 1
+  },
+  "vertex(VertexConsumer,Matrix4f,Vector3f,float,float)": {
+   "VertexConsumer buffer, Matrix4fc matrix, Vector3f point, float u, float v": 1
+  },
+  "vertex(VertexConsumer,Matrix4f,Vector3f,float,float,int)": {
+   "VertexConsumer buffer, Matrix4fc matrix, Vector3f point, float u, float v, int color": 1
+  },
+  "wall(Block,ResourceLocation)": {
+   "BlockModelGenerators blockModels, Block wall, Material texture": 1
+  },
+  "wasExploded(Level,BlockPos,Explosion)": {
+   "ServerLevel level, BlockPos pos, Explosion explosion": 1,
+   "ServerLevel world, BlockPos pos, Explosion explosion": 1
+  },
+  "withParent(TagKey,ResourceLocation)": {
+   "TagKey<Item> parent, Identifier location": 1
+  },
+  "work(ServerLevel,Task)": {
+   "Task task": 1
+  },
+  "write(CompoundTag)": {
+   "ValueOutput output": 1
+  },
+  "write(CompoundTag,Provider)": {
+   "ValueOutput output": 2
+  },
+  "write(ItemStack,CompoundTag,Provider)": {
+   "ItemStack stack, Contents contents": 1
+  },
+  "write(Map<TransmissionType,? extends IPersistentConfigInfo>,boolean)": {
+   "ValueOutput configOutput, Map<TransmissionType, ? extends IPersistentConfigInfo> configInfo, boolean full": 1
+  },
+  "write(Provider,CompoundTag)": {
+   "ValueOutput output": 6
+  },
+  "writeEnum(CompoundTag,String,Enum)": {
+   "ValueOutput output, String key, Enum<?> e": 1
+  },
+  "writeToNBT()": {
+   "ValueOutput output": 1
+  },
+  "writeToNBT(CompoundTag)": {
+   "ValueOutput output": 3
+  },
+  "writeToNBT(CompoundTag,Provider)": {
+   "ValueOutput data": 11,
+   "ValueOutput output": 13
+  },
+  "writeToNBT(CompoundTag,String,Provider)": {
+   "ValueOutput output, String name": 1,
+   "ValueOutput output, String subtag": 2
+  },
+  "writeToNBT(Provider)": {
+   "ValueOutput output": 1
+  }
+ },
+ "members": {
+  "AddReloadListenerEvent": {
+   "AddServerReloadListenersEvent": 2
+  },
+  "AnimationDefinition": {
+   "KeyframeAnimation": 5
+  },
+  "ArmorItem": {
+   "Item": 11
+  },
+  "BakedModel": {
+   "Object": 1
+  },
+  "Block": {
+   "BlockTintSources": 4,
+   "Blocks": 6
+  },
+  "BlockAndTintGetter": {
+   "BlockAndLightGetter": 2
+  },
+  "BlockBehaviour": {
+   "Nullable": 1
+  },
+  "BlockColor": {
+   "BlockTintSource": 3
+  },
+  "BlockEntity": {
+   "BaseBlockEntity": 1
+  },
+  "BlockGetter": {
+   "BlockAndTintGetter": 2
+  },
+  "BlockModel": {
+   "UnbakedModel": 1
+  },
+  "BlockPos": {
+   "Long": 1
+  },
+  "BlockStateProperties": {
+   "BlockLevitator": 1
+  },
+  "BreakEvent": {
+   "BreakBlockEvent": 2
+  },
+  "CODEC_NONEMPTY": {
+   "CODEC": 3
+  },
+  "CONTENTS_STREAM_CODEC": {
+   "OPTIONAL_CONTENTS_STREAM_CODEC": 2
+  },
+  "CharPredicate": {
+   "IntPredicate": 13
+  },
+  "ChunkPos": {
+   "Long": 1
+  },
+  "ClickType": {
+   "ContainerInput": 16
+  },
+  "Component": {
+   "TooltipLine": 1
+  },
+  "CompoundTag": {
+   "ContainerContents": 34,
+   "ValueInput": 25,
+   "ValueOutput": 13
+  },
+  "ConnectionType": {
+   "VisualConnectionStatus": 1
+  },
+  "DAMAGE_BOOST": {
+   "STRENGTH": 5
+  },
+  "DAMAGE_RESISTANCE": {
+   "RESISTANCE": 2
+  },
+  "DIG_SLOWDOWN": {
+   "MINING_FATIGUE": 1
+  },
+  "DIG_SPEED": {
+   "HASTE": 7
+  },
+  "DIRT": {
+   "SUBSTRATE_OVERWORLD": 1
+  },
+  "DRAGON_BREATH": {
+   "SMOKE": 2
+  },
+  "DataComponentInput": {
+   "DataComponentGetter": 10
+  },
+  "DataComponentPredicate": {
+   "DataComponentExactPredicate": 2
+  },
+  "DiggerItem": {
+   "IsMekanismTool": 1
+  },
+  "DimensionDataStorage": {
+   "SavedDataStorage": 2
+  },
+  "DimensionTransition": {
+   "TeleportTransition": 2
+  },
+  "DyeItem": {
+   "Item": 1
+  },
+  "ElytraLayer": {
+   "WingsLayer": 1
+  },
+  "EnergyStorage": {
+   "Energy": 9,
+   "EnergyHandler": 1
+  },
+  "Entity": {
+   "Player": 6
+  },
+  "EquipmentSlot": {
+   "Hand": 1
+  },
+  "Explosion": {
+   "ServerExplosion": 1
+  },
+  "FIRE_RESISTANT": {
+   "DAMAGE_RESISTANT": 2
+  },
+  "FLAT_CODEC": {
+   "CODEC": 1
+  },
+  "FarmBlock": {
+   "FarmlandBlock": 4
+  },
+  "FluidHandler": {
+   "Fluid": 14
+  },
+  "FluidStack": {
+   "FluidResource": 12,
+   "FluidStackTemplate": 27
+  },
+  "FluidTank": {
+   "FluidStacksResourceHandler": 3
+  },
+  "FluidType": {
+   "WadingFluidType": 2
+  },
+  "FriendlyByteBuf": {
+   "RegistryFriendlyByteBuf": 1
+  },
+  "GuiGraphics": {
+   "GuiGraphicsExtractor": 234
+  },
+  "HARM": {
+   "INSTANT_DAMAGE": 6
+  },
+  "HEAL": {
+   "INSTANT_HEALTH": 7
+  },
+  "Holder": {
+   "Item": 2
+  },
+  "IDataComponentHolderExtension": {
+   "DataComponentHolder": 1
+  },
+  "IEnergyStorage": {
+   "EnergyHandler": 12
+  },
+  "IFluidHandler": {
+   "IStorageFluidHandler": 30
+  },
+  "IGeometryLoader": {
+   "UnbakedModelLoader": 1
+  },
+  "IItemHandler": {
+   "Object": 1
+  },
+  "IItemHandlerModifiable": {
+   "ItemStacksResourceHandler": 3
+  },
+  "INSTANCE": {
+   "instance": 2
+  },
+  "IntProvider": {
+   "IntProviders": 1
+  },
+  "Item": {
+   "Identifier": 1,
+   "ItemResource": 1,
+   "Items": 11,
+   "VoidGearItem": 1
+  },
+  "ItemHandler": {
+   "Item": 17
+  },
+  "ItemHandlerHelper": {
+   "Utils": 7
+  },
+  "ItemInteractionResult": {
+   "InteractionResult": 103
+  },
+  "ItemStack": {
+   "ItemInstance": 1,
+   "ItemResource": 76,
+   "ItemStackTemplate": 130
+  },
+  "ItemStackHandler": {
+   "ISlotStackAccessor": 1,
+   "ItemStacksResourceHandler": 30,
+   "SigilInv": 2
+  },
+  "JUMP": {
+   "JUMP_BOOST": 9
+  },
+  "LIST_STREAM_CODEC": {
+   "OPTIONAL_LIST_STREAM_CODEC": 1
+  },
+  "Level": {
+   "LevelReader": 5,
+   "ServerLevel": 32
+  },
+  "LevelAccessor": {
+   "LevelReader": 5,
+   "ServerLevelAccessor": 2
+  },
+  "LevelReader": {
+   "BlockGetter": 2
+  },
+  "LightTexture": {
+   "LightCoordsUtil": 9
+  },
+  "LivingEntity": {
+   "HumanoidRenderState": 2
+  },
+  "LocalPlayer": {
+   "AbstractClientPlayer": 1
+  },
+  "LootContextParam": {
+   "ContextKey": 5
+  },
+  "LootContextParamSet": {
+   "ContextKeySet": 2
+  },
+  "MOVEMENT_SLOWDOWN": {
+   "SLOWNESS": 14
+  },
+  "MOVEMENT_SPEED": {
+   "SPEED": 14
+  },
+  "Material": {
+   "SpriteId": 9
+  },
+  "MetadataSectionSerializer": {
+   "MetadataSectionType": 1
+  },
+  "MethodsReturnNonnullByDefault": {
+   "NullMarked": 64
+  },
+  "MobSpawnType": {
+   "EntitySpawnReason": 26
+  },
+  "MultiBufferSource": {
+   "SubmitNodeCollector": 1
+  },
+  "NeoForgeStreamCodecs": {
+   "StreamCodec": 2
+  },
+  "NonNullList": {
+   "List": 1
+  },
+  "PacketDistributor": {
+   "ClientPacketDistributor": 63,
+   "NVPayloads": 1
+  },
+  "PickaxeItem": {
+   "Item": 2
+  },
+  "Player": {
+   "ServerPlayer": 1
+  },
+  "PoseStack": {
+   "Matrix3x2fStack": 6
+  },
+  "Recipe": {
+   "MekanismRecipe": 1
+  },
+  "RecipeType": {
+   "IRecipeType": 61
+  },
+  "RegisterClientReloadListenersEvent": {
+   "AddClientReloadListenersEvent": 2
+  },
+  "RegistryFriendlyByteBuf": {
+   "FriendlyByteBuf": 1
+  },
+  "RenderType": {
+   "RenderTypes": 2
+  },
+  "ResourceLocation": {
+   "Identifier": 2290,
+   "String": 1
+  },
+  "ResourceLocationArgument": {
+   "IdentifierArgument": 2
+  },
+  "RuleBasedBlockStateProvider": {
+   "SimpleStateProvider": 2
+  },
+  "SINGLE_ITEM_CODEC": {
+   "CODEC": 1
+  },
+  "ServerPlayer": {
+   "Player": 1
+  },
+  "ShapedRecipeBuilder": {
+   "ShapeBasedRecipeBuilder": 1
+  },
+  "SimpleContainer": {
+   "Container": 1
+  },
+  "SimpleWeightedRandomList": {
+   "WeightedList": 7
+  },
+  "SlimeOuterLayer": {
+   "OuterLayer": 1
+  },
+  "SlotItemHandler": {
+   "ResourceHandlerSlot": 4
+  },
+  "StackedContents": {
+   "StackedItemContents": 2
+  },
+  "Storage": {
+   "Capacity": 1
+  },
+  "SwordItem": {
+   "Item": 3,
+   "ItemMekanismSword": 1
+  },
+  "TREES_BIRCH_AND_OAK": {
+   "TREES_BIRCH_AND_OAK_LEAF_LITTER": 1
+  },
+  "TagKey": {
+   "HolderSet": 1
+  },
+  "TagsProvider": {
+   "KeyTagProvider": 1
+  },
+  "TextureSheetParticle": {
+   "SingleQuadParticle": 2
+  },
+  "ThrownItemRenderer": {
+   "EmptyEntityRenderer": 1
+  },
+  "ThrownPotion": {
+   "AbstractThrownPotion": 1
+  },
+  "Tier": {
+   "BaseMekanismMaterial": 1
+  },
+  "Tiers": {
+   "ToolMaterial": 13
+  },
+  "Type": {
+   "ArmorType": 1
+  },
+  "UnbakedGeometryHelper": {
+   "UnbakedElementsHelper": 1
+  },
+  "UseAnim": {
+   "ItemUseAnimation": 19
+  },
+  "VAR_INT": {
+   "VAR_LONG": 1
+  },
+  "VAR_LONG": {
+   "VAR_INT": 4
+  },
+  "Vec3": {
+   "BlockPos": 1
+  },
+  "WeightedRandomList": {
+   "WeightedList": 1
+  },
+  "Wrapper": {
+   "Weighted": 3
+  },
+  "addAll": {
+   "forEach": 1
+  },
+  "addSlot": {
+   "addContainer": 85
+  },
+  "amount": {
+   "getLongValue": 1
+  },
+  "asLong": {
+   "pack": 39
+  },
+  "breakItem": {
+   "breakInput": 1
+  },
+  "broadcast": {
+   "sendToTrackingPlayers": 1
+  },
+  "canChangeDimensions": {
+   "canTeleport": 3
+  },
+  "canInteractWithBlock": {
+   "isWithinBlockInteractionRange": 10
+  },
+  "canInteractWithEntity": {
+   "isWithinEntityInteractionRange": 1
+  },
+  "charge": {
+   "getEnergy": 1
+  },
+  "color": {
+   "setColor": 2
+  },
+  "conduit": {
+   "transport": 1
+  },
+  "container": {
+   "energyHandler": 1
+  },
+  "contains": {
+   "isPresent": 1
+  },
+  "copy": {
+   "create": 13,
+   "getItem": 1
+  },
+  "copyWithCount": {
+   "toStack": 1
+  },
+  "data": {
+   "value": 4
+  },
+  "delegate": {
+   "pedestal": 1
+  },
+  "displayClientMessage": {
+   "sendOverlayMessage": 63,
+   "sendSystemMessage": 8
+  },
+  "dist": {
+   "getDist": 19
+  },
+  "drawCenteredString": {
+   "centeredText": 9
+  },
+  "drawString": {
+   "text": 70
+  },
+  "drawWordWrap": {
+   "textWithWordWrap": 1
+  },
+  "experience": {
+   "stored_xp": 1
+  },
+  "forget": {
+   "removeResearch": 1
+  },
+  "fromStack": {
+   "fromStackNoUuidCache": 4
+  },
+  "getAllKeys": {
+   "keySet": 5
+  },
+  "getAmount": {
+   "amount": 17
+  },
+  "getAsLong": {
+   "getAsInt": 1
+  },
+  "getAttackDamageBonus": {
+   "attackDamageBonus": 2
+  },
+  "getBaseDamage": {
+   "baseDamage": 3
+  },
+  "getBlockHolder": {
+   "typeHolder": 10
+  },
+  "getCommandSenderWorld": {
+   "level": 9
+  },
+  "getComponents": {
+   "getComponentsPatch": 9
+  },
+  "getCompound": {
+   "childOrEmpty": 1,
+   "getCompoundOrEmpty": 7
+  },
+  "getContents": {
+   "contents": 1
+  },
+  "getCookingTime": {
+   "cookingTime": 1
+  },
+  "getCount": {
+   "amountAsLong": 3,
+   "count": 8
+  },
+  "getData": {
+   "getStateData": 1
+  },
+  "getDigSpeed": {
+   "getDestroySpeed": 1
+  },
+  "getDirection": {
+   "direction": 5
+  },
+  "getDouble": {
+   "getDoubleOr": 10
+  },
+  "getEnergyStored": {
+   "getAmountAsInt": 1,
+   "getAmountAsLong": 1
+  },
+  "getEntity": {
+   "entity": 1
+  },
+  "getFluid": {
+   "asStack": 1,
+   "getResource": 1
+  },
+  "getFluidAmount": {
+   "amountAsLong": 1,
+   "getAmountAsInt": 1,
+   "getAmountAsLong": 1
+  },
+  "getFluidHolder": {
+   "typeHolder": 3
+  },
+  "getFluidInTank": {
+   "getFluid": 2
+  },
+  "getGrid": {
+   "assertGridOnline": 2
+  },
+  "getGuiLeft": {
+   "getLeftPos": 2
+  },
+  "getGuiTop": {
+   "getTopPos": 2
+  },
+  "getHolderOrThrow": {
+   "getOrThrow": 8
+  },
+  "getIncorrectBlocksForDrops": {
+   "incorrectBlocksForDrops": 1
+  },
+  "getIngredient": {
+   "ingredient": 1
+  },
+  "getIngredients": {
+   "ingredients": 1
+  },
+  "getInt": {
+   "getIntOr": 114
+  },
+  "getInventory": {
+   "inventory": 4
+  },
+  "getItem": {
+   "getStackCopy": 1
+  },
+  "getItemHolder": {
+   "typeHolder": 21
+  },
+  "getItemStack": {
+   "getItemType": 4
+  },
+  "getItems": {
+   "getIngredientItems": 4
+  },
+  "getLightColor": {
+   "getLightCoords": 1
+  },
+  "getList": {
+   "getListOrEmpty": 1
+  },
+  "getLong": {
+   "getLongOr": 8
+  },
+  "getManager": {
+   "getLookup": 5
+  },
+  "getMaxBuildHeight": {
+   "getMaxY": 16
+  },
+  "getMaxEnergyStored": {
+   "getCapacityAsInt": 2
+  },
+  "getMessage": {
+   "message": 1
+  },
+  "getMinBuildHeight": {
+   "getMinY": 26
+  },
+  "getMinSection": {
+   "getMinSectionY": 1
+  },
+  "getName": {
+   "name": 6
+  },
+  "getNearest": {
+   "getApproximateNearest": 1
+  },
+  "getNewDamage": {
+   "getHealthDamage": 1,
+   "getInflictedDamage": 1
+  },
+  "getNormal": {
+   "getUnitVec3i": 11
+  },
+  "getOrCreateTag": {
+   "getOrThrow": 1,
+   "getTagOrEmpty": 2
+  },
+  "getOrThrow": {
+   "getValueOrThrow": 2
+  },
+  "getOutput": {
+   "getTransferRate": 1
+  },
+  "getParam": {
+   "getOptionalParameter": 2
+  },
+  "getParamOrNull": {
+   "getOptionalParameter": 7
+  },
+  "getParts": {
+   "partsOf": 1
+  },
+  "getPixelRGBA": {
+   "getPixel": 3
+  },
+  "getPlacementType": {
+   "placementType": 1
+  },
+  "getPlayerName": {
+   "playerName": 2
+  },
+  "getPosition": {
+   "position": 2
+  },
+  "getRandomValue": {
+   "getRandom": 2
+  },
+  "getRecipeManager": {
+   "recipeAccess": 21
+  },
+  "getRepairIngredient": {
+   "getRepairItems": 1
+  },
+  "getResultItem": {
+   "result": 3
+  },
+  "getSelected": {
+   "getSelectedItem": 7
+  },
+  "getSkin": {
+   "getSkinId": 3
+  },
+  "getSlotUnderMouse": {
+   "getHoveredSlot": 1
+  },
+  "getSlots": {
+   "size": 98
+  },
+  "getSpeed": {
+   "speed": 1
+  },
+  "getStack": {
+   "asStack": 2,
+   "resource": 2
+  },
+  "getStackInSlot": {
+   "getResource": 17
+  },
+  "getStateForPlacement": {
+   "getStateForPlacementNN": 3
+  },
+  "getString": {
+   "getStringOr": 32
+  },
+  "getTagNames": {
+   "listTagIds": 2
+  },
+  "getTags": {
+   "tags": 7
+  },
+  "getTankCapacity": {
+   "getAmountAsLong": 1,
+   "getMainCapacity": 1
+  },
+  "getTanks": {
+   "size": 22
+  },
+  "getTarget": {
+   "getHitResult": 2
+  },
+  "getTier": {
+   "getTierNN": 1
+  },
+  "getTimer": {
+   "getDeltaTracker": 6
+  },
+  "getTimestamp": {
+   "timestamp": 2
+  },
+  "getToasts": {
+   "getToastManager": 1
+  },
+  "getTool": {
+   "getRequiredTool": 2
+  },
+  "getType": {
+   "typeHolder": 2
+  },
+  "getUUID": {
+   "uuid": 2
+  },
+  "getUnsafe": {
+   "copyTag": 5
+  },
+  "getUses": {
+   "durability": 1,
+   "getDurability": 1
+  },
+  "getXSize": {
+   "getImageWidth": 1
+  },
+  "getYSize": {
+   "getImageHeight": 1
+  },
+  "hLine": {
+   "horizontalLine": 2
+  },
+  "handler": {
+   "setHandler": 1
+  },
+  "hasImpulse": {
+   "needsSync": 2
+  },
+  "hasNoItems": {
+   "isEmpty": 1
+  },
+  "hasRestriction": {
+   "hasHome": 1
+  },
+  "holders": {
+   "listElements": 9
+  },
+  "identity": {
+   "IDENTITY": 1
+  },
+  "insert": {
+   "addEssentia": 3
+  },
+  "isAlliedTo": {
+   "considersEntityAsAlly": 1
+  },
+  "isEmpty": {
+   "isPresent": 1
+  },
+  "isFluidValid": {
+   "isValid": 4
+  },
+  "isInWorldBounds": {
+   "isInValidBounds": 1
+  },
+  "isOnCooldown": {
+   "isCoolingDown": 1
+  },
+  "isSameItemSameComponents": {
+   "equals": 1
+  },
+  "isStrict": {
+   "componentsExhaustive": 1
+  },
+  "item": {
+   "itemResource": 3
+  },
+  "items": {
+   "getNonEquipmentItems": 10
+  },
+  "length": {
+   "size": 3
+  },
+  "level": {
+   "serverLevel": 1
+  },
+  "literal": {
+   "translatable": 1
+  },
+  "load": {
+   "CODEC": 1,
+   "deserialize": 1
+  },
+  "location": {
+   "identifier": 173
+  },
+  "move": {
+   "getBottomCenter": 1
+  },
+  "moveTo": {
+   "snapTo": 23
+  },
+  "name": {
+   "shortName": 3
+  },
+  "noCollission": {
+   "noCollision": 4
+  },
+  "nonEmptyStream": {
+   "nonEmptyItemCopyStream": 2
+  },
+  "nonTicking": {
+   "normal": 1
+  },
+  "output": {
+   "outputTemplate": 2
+  },
+  "pickSprite": {
+   "setSpriteFromAge": 1
+  },
+  "popPose": {
+   "popMatrix": 22
+  },
+  "populateDefaultEquipmentEnchantments": {
+   "enchantSpawnedWeapon": 1
+  },
+  "pushPose": {
+   "popMatrix": 1,
+   "pushMatrix": 18
+  },
+  "random": {
+   "getRandom": 113
+  },
+  "readResourceLocation": {
+   "readIdentifier": 1
+  },
+  "register": {
+   "registerBlock": 5,
+   "registerItem": 52
+  },
+  "registry": {
+   "lookup": 8,
+   "lookupOrThrow": 1
+  },
+  "registryOrThrow": {
+   "lookupOrThrow": 18
+  },
+  "remove": {
+   "discard": 4
+  },
+  "render": {
+   "extractContents": 1,
+   "extractRenderState": 9
+  },
+  "renderBackground": {
+   "extractBackground": 1
+  },
+  "renderBg": {
+   "extractBg": 6
+  },
+  "renderComponentTooltip": {
+   "setComponentTooltipForNextFrame": 10
+  },
+  "renderItem": {
+   "item": 11
+  },
+  "renderItemDecorations": {
+   "itemDecorations": 3
+  },
+  "renderLabels": {
+   "extractLabels": 1
+  },
+  "renderOutline": {
+   "outline": 1
+  },
+  "renderTooltip": {
+   "extractTooltip": 12,
+   "setTooltipForNextFrame": 12
+  },
+  "renderWidget": {
+   "extractContents": 1,
+   "extractWidget": 3
+  },
+  "restrictTo": {
+   "setHomeTo": 1
+  },
+  "result": {
+   "patchBuilder": 2,
+   "resultTemplate": 1
+  },
+  "selected": {
+   "getSelectedSlot": 12
+  },
+  "serverLevel": {
+   "level": 29
+  },
+  "setChanged": {
+   "setChangedAndSync": 1
+  },
+  "setCooldown": {
+   "startCooldown": 1
+  },
+  "setHasAmbientOcclusion": {
+   "setAmbientOcclusion": 1
+  },
+  "setNoRepair": {
+   "setNoCombineRepair": 5
+  },
+  "slot": {
+   "getSlotIndex": 2
+  },
+  "startAlpha": {
+   "peakAlpha": 3
+  },
+  "tell": {
+   "schedule": 2
+  },
+  "thenIdle": {
+   "thenWaitUntil": 1
+  },
+  "toItem": {
+   "create": 5
+  },
+  "toLong": {
+   "pack": 18
+  },
+  "trail": {
+   "trailBuffer": 1
+  },
+  "updateInWaterStateAndDoFluidPushing": {
+   "updateFluidInteraction": 1
+  },
+  "vLine": {
+   "verticalLine": 2
+  },
+  "value": {
+   "setValue": 1
+  },
+  "writeResourceLocation": {
+   "writeIdentifier": 4,
+   "writeResourceKey": 1
+  }
+ },
+ "pairs": 7173,
+ "rewrites": {
+  "addDefaultExtraVegetation/1": {
+   ".addDefaultExtraVegetation($1, false)": 1
+  },
+  "addItemStack/1": {
+   ".add($1)": 23,
+   ".add($1.create())": 1
+  },
+  "addMobCharge/3": {
+   ".addMobCharge($1(), $2, $3)": 1
+  },
+  "addSlot/1": {
+   ".addContainer($1)": 76
+  },
+  "addSlots/5": {
+   ".addSlots($1, $2, $3, $4, $5, \"back\")": 1
+  },
+  "addToTooltip/1": {
+   ".addToTooltip(TooltipContext.EMPTY, $1, TooltipFlag.NORMAL, /*unused*/DataComponentMap.EMPTY)": 1
+  },
+  "addToTooltip/3": {
+   ".addToTooltip($1, $2, $3, stack)": 1
+  },
+  "blasting/5": {
+   ".blasting($1, $2, CookingBookCategory.MISC, $3, $4, $5)": 2
+  },
+  "blitSprite/5": {
+   ".blitSprite(RenderPipelines.GUI_TEXTURED, $1, $2, $3, $4, $5)": 3
+  },
+  "blitSprite/9": {
+   ".blitSprite(RenderPipelines.GUI_TEXTURED, $1, $2, $3, $4, $5, $6, $7, $8, $9)": 1
+  },
+  "breakItem/2": {
+   ".breakInput($1, $2)": 1
+  },
+  "canChangeDimensions/2": {
+   ".canTeleport($1, $2)": 3
+  },
+  "coldEnoughToSnow/1": {
+   ".coldEnoughToSnow($1, seaLevel)": 1
+  },
+  "convertToZombieType/1": {
+   ".convertToZombieType(level, $1)": 2
+  },
+  "createItem/1": {
+   ".createItem($1.item(), $1.components())": 4
+  },
+  "deactivate/2": {
+   ".deactivate($1, level, $2)": 3
+  },
+  "deniesDrops/1": {
+   ".deniesDrops(blocks.getOrThrow($1))": 1,
+   ".deniesDrops(context.lookupOrThrow(Registries.BLOCK).getOrThrow($1))": 2
+  },
+  "deserializeNBT/1": {
+   ".deserialize(TagValueInput.create(ProblemReporter.DISCARDING, helper.getLevel().registryAccess(), $1.buildResult()))": 1
+  },
+  "dispenseArmor/2": {
+   ".dispenseEquipment($1, $2)": 1
+  },
+  "doHurtTarget/1": {
+   ".doHurtTarget(level, $1)": 2,
+   ".doHurtTarget(serverLevel, $1)": 2
+  },
+  "emit/2": {
+   ".emit($1, $2, null)": 4,
+   ".emit($1, $2, transaction)": 4
+  },
+  "entityInside/4": {
+   ".entityInside($1, $2, $3, $4, effectApplier, flag)": 2
+  },
+  "fromSection/1": {
+   ".fromSection($1())": 4
+  },
+  "getBoolean/1": {
+   ".getBooleanOr($1, activeCooled)": 1,
+   ".getBooleanOr($1, attunedType != null)": 1,
+   ".getBooleanOr($1, false)": 74,
+   ".getBooleanOr($1, redstoneReactive)": 1,
+   ".getBooleanOr($1, true)": 3
+  },
+  "getByte/1": {
+   ".get($1)": 1,
+   ".getByteOr($1, (byte) 0)": 10
+  },
+  "getChunk/2": {
+   ".getChunk($1(), $2())": 10
+  },
+  "getChunk/3": {
+   ".getChunk($1(), $2(), $3)": 1
+  },
+  "getCloneItemStack/3": {
+   ".getCloneItemStack($1, $2, $3, includeData)": 1
+  },
+  "getCreatorModId/1": {
+   ".getCreatorModId(registries, $1)": 1
+  },
+  "getDigSpeed/2": {
+   ".getDestroySpeed($1, $2)": 1
+  },
+  "getDouble/1": {
+   ".getDoubleOr($1, 0)": 1,
+   ".getDoubleOr($1, 0.0)": 10,
+   ".getDoubleOr($1, 0d)": 22,
+   ".getDoubleOr($1, lastProcessed)": 1
+  },
+  "getFloat/1": {
+   ".getFloatOr($1, 0.0F)": 3,
+   ".getFloatOr($1, 0f)": 9,
+   ".getFloatOr($1, core.charge())": 1
+  },
+  "getFluidContained/1": {
+   ".getFirstStackContained($1)": 2
+  },
+  "getHolder/1": {
+   ".get($1)": 4
+  },
+  "getHolderOrThrow/1": {
+   ".getLevel(enchantmentRegistry.getOrThrow($1))": 2,
+   ".getOrThrow($1)": 10
+  },
+  "getInt/1": {
+   ".getIntOr($1, -1)": 2,
+   ".getIntOr($1, 0)": 133,
+   ".getIntOr($1, Integer.MIN_VALUE)": 1
+  },
+  "getLong/1": {
+   ".getIntOr($1, usedSoFar)": 5,
+   ".getLongOr($1, 0)": 15,
+   ".getLongOr($1, lastReceivedEnergy)": 1
+  },
+  "getManager/2": {
+   ".getFrequency($1, $2, frequencyData.selectedFrequency.getOwner())": 1,
+   ".getFrequency($1, $2, owner)": 1,
+   ".getLookup($1, $2)": 7
+  },
+  "getNearest/3": {
+   ".getApproximateNearest($1, $2, $3)": 1
+  },
+  "getParam/1": {
+   ".getOptionalParameter($1)": 2
+  },
+  "getParamOrNull/1": {
+   ".getOptionalParameter($1)": 10
+  },
+  "getPixelRGBA/2": {
+   ".getPixel($1, $2)": 3
+  },
+  "getPrecipitationAt/1": {
+   ".getPrecipitationAt($1, seaLevel)": 2
+  },
+  "getProgressAabb/3": {
+   ".getProgressAabb($1, $2, $3, new Vec3(0.5, 0.0, 0.5))": 1
+  },
+  "getProgressDeltaAabb/4": {
+   ".getProgressDeltaAabb($1, $2, $3, $4, pos.getBottomCenter())": 1
+  },
+  "getRecipesFor/3": {
+   ".getRecipesFor($3, $1, $2)": 1
+  },
+  "getShort/1": {
+   ".getShortOr($1, (short) 0)": 2
+  },
+  "getSlots/1": {
+   ".get($1)": 1
+  },
+  "getString/1": {
+   ".getStringOr($1, \"\")": 15,
+   ".getStringOr($1, \"silk_touch\")": 1,
+   ".getStringOr($1, \"solid\")": 1
+  },
+  "getTag/1": {
+   ".get($1)": 11
+  },
+  "getTemperature/1": {
+   ".getBiome($1)": 2,
+   ".getTemperature($1, seaLevel)": 3
+  },
+  "getTicker/1": {
+   ".getTicker($1())": 1
+  },
+  "hasChunk/2": {
+   ".hasChunk($1(), $2())": 2
+  },
+  "hurt/2": {
+   ".hurtServer((ServerLevel) entity.level(), $1, $2)": 22,
+   ".hurtServer((ServerLevel) player.level(), $1, $2)": 3,
+   ".hurtServer(level, $1, $2)": 17,
+   ".hurtServer(world, $1, $2)": 2
+  },
+  "hurtCurrentlyUsedShield/1": {
+   ".hurtBlockingItem(level, blockingWith, livingEntity, livingEntity.getUsedItemHand(), damageBlocked, $1)": 1
+  },
+  "incrementOpeners/4": {
+   ".incrementOpeners($1, $2, $3, $4, $1.getContainerInteractionRange())": 2
+  },
+  "interactWithFluidHandler/3": {
+   ".interactWithFluidHandler($1, $2, pos, $3)": 1
+  },
+  "isInvulnerableTo/1": {
+   ".isInvulnerableTo(level, $1)": 10
+  },
+  "load/1": {
+   ".load(ValueIOHelper.inputFromCompoundTag(level.registryAccess(), $1))": 3,
+   ".load(ValueIOHelper.inputFromCompoundTag(screen.getMinecraft().level.registryAccess(), $1))": 1
+  },
+  "lock/2": {
+   ".lock($1, $2, null)": 1
+  },
+  "minesAndDrops/2": {
+   ".minesAndDrops(blocks.getOrThrow($1), $2)": 4
+  },
+  "onContentsChanged/1": {
+   ".onContentsChanged($1, previousContents)": 3
+  },
+  "onDestroyedByPlayer/5": {
+   ".onDestroyedByPlayer($1, $2, $3, stack, $4, $5)": 1,
+   ".onDestroyedByPlayer($1, $2, $3, toolStack, $4, $5)": 1
+  },
+  "onItemUse/2": {
+   ".onItemUse($1, $2, transaction)": 1
+  },
+  "popResourceFromFace/4": {
+   ".popResourceFromFace($1, $2, $3, $4.copyWithCount(toInsert - inserted))": 1
+  },
+  "serialize/2": {
+   ".serialize($1.fieldOf(SerializationConstants.MODE), $2)": 1,
+   ".serialize($1.fieldOf(SerializationConstants.RADIATION), $2)": 1
+  },
+  "setChunkForced/3": {
+   ".setChunkForced($1(), $2(), $3)": 3
+  },
+  "setLargeFeatureSeed/3": {
+   ".setLargeFeatureSeed($1, $2(), $3())": 1
+  },
+  "setOwnerUUID/1": {
+   ".setOwnerUUID($1, null)": 4,
+   ".setOwnerUUID($1, transaction)": 3
+  },
+  "setSprite/1": {
+   ".setSprite($1, layer, layer.translucent() ? Sheets.translucentBlockItemSheet() : Sheets.cutoutBlockItemSheet())": 1
+  },
+  "shaped/1": {
+   ".shaped(items, $1)": 63
+  },
+  "shaped/2": {
+   ".shaped(BuiltInRegistries.ITEM, $1, $2)": 1,
+   ".shaped(items, $1, $2)": 72
+  },
+  "shaped/3": {
+   ".shaped(items, $1, $2, $3)": 13
+  },
+  "shapeless/1": {
+   ".shapeless(items, $1)": 8
+  },
+  "shapeless/2": {
+   ".shapeless(items, $1, $2)": 14
+  },
+  "shapeless/3": {
+   ".shapeless(items, $1, $2, $3)": 14
+  },
+  "smelting/5": {
+   ".smelting($1, $2, CookingBookCategory.MISC, $3, $4, $5)": 3
+  },
+  "spawnAtLocation/1": {
+   ".spawnAtLocation(level, $1)": 3,
+   ".spawnAtLocation(server, $1)": 1,
+   ".spawnAtLocation(sl, $1)": 1
+  },
+  "spawnAtLocation/2": {
+   ".spawnAtLocation(serverLevel, $1, $2)": 1
+  },
+  "startRiding/2": {
+   ".startRiding($1, $2, false)": 1
+  },
+  "sync/1": {
+   ".sync($1, transaction)": 6
+  },
+  "tag/1": {
+   ".tag($1, toCheck)": 2
+  },
+  "tryTransfer/7": {
+   ".tryTransfer($1, $2, $3, $4, $5.identifier(), $6, $7)": 1
+  },
+  "unlock/1": {
+   ".unlock($1, null)": 1
+  },
+  "update/1": {
+   ".update(level, $1)": 3
+  },
+  "updateShape/6": {
+   ".updateShape($1, $4, scheduledTickAccess, $5, $2, $6, $3, random)": 1,
+   ".updateShape($1, $4, tickAccess, $5, $2, $6, $3, random)": 1,
+   ".updateShape($1, $4, ticks, $5, $2, $6, $3, random)": 5
+  },
+  "withFont/1": {
+   ".withFont(new FontDescription.Resource($1))": 1
+  },
+  "writeResourceLocation/1": {
+   ".writeIdentifier($1)": 4,
+   ".writeResourceKey($1)": 1
+  }
+ },
+ "sources": [
+  "NeoVitae-26.1.2",
+  "Thaumaturge-main",
+  "ae2-new",
+  "mek-new",
+  "sbackpacks-new",
+  "sstorage-new"
+ ]
+}

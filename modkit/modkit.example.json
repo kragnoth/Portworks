@@ -1,0 +1,18 @@
+{
+  "namespace": "mymod",
+  "java_roots": ["src/main/java"],
+  "resource_roots": ["src/main/resources", "src/generated/resources"],
+  "lib_sources": ["$MODKIT_MC", "$MODKIT_NEO"],
+  "neo_patches": ["$MODKIT_NEO_PATCHES"],
+  "base_package": "com.example.mymod",
+  "target": "1.21.1",
+  "cache_dir": ".modkit_cache",
+
+  "ref_java": ["/path/to/original-mod/src/main/java"],
+  "ref_resources": ["/path/to/original-mod/src/main/resources", "/path/to/original-mod/src/generated/resources"],
+  "ref_namespace": "originalmod",
+
+  "old_lib_sources": ["$MODKIT_OLD_MC", "$MODKIT_OLD_NEO"],
+  "old_neo_patches": ["$MODKIT_OLD_NEO_PATCHES"],
+  "learned_file": "modkit_learned.json"
+}

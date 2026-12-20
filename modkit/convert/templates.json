@@ -1,0 +1,120 @@
+{
+  "_doc": "Expression templates for redesigned members with no one-to-one replacement, keyed by the exact OLD member (owner.name:desc as Resolve.java reports it). {recv} = receiver text, {0}.. = argument texts. Applied before the API map; conf works like map confidence.",
+  "net/minecraft/world/item/crafting/Ingredient.getItems:()[Lnet/minecraft/world/item/ItemStack;": {
+    "tpl": "{recv}.items().map(net.minecraft.world.item.ItemStack::new).toArray(net.minecraft.world.item.ItemStack[]::new)",
+    "conf": 0.95,
+    "why": "26.1: ingredients are holder sets; same array as before"
+  },
+  "net/minecraft/nbt/CompoundTag.getByte:(Ljava/lang/String;)B": {
+    "tpl": "{recv}.getByteOr({0}, (byte) 0)",
+    "conf": 0.97,
+    "why": "26.1: getters return Optional; the ...Or getter keeps 1.21.1 defaults"
+  },
+  "net/minecraft/nbt/CompoundTag.getShort:(Ljava/lang/String;)S": {
+    "tpl": "{recv}.getShortOr({0}, (short) 0)",
+    "conf": 0.97,
+    "why": "26.1: getters return Optional; the ...Or getter keeps 1.21.1 defaults"
+  },
+  "net/minecraft/nbt/CompoundTag.getInt:(Ljava/lang/String;)I": {
+    "tpl": "{recv}.getIntOr({0}, 0)",
+    "conf": 0.97,
+    "why": "26.1: getters return Optional; the ...Or getter keeps 1.21.1 defaults"
+  },
+  "net/minecraft/nbt/CompoundTag.getLong:(Ljava/lang/String;)J": {
+    "tpl": "{recv}.getLongOr({0}, 0L)",
+    "conf": 0.97,
+    "why": "26.1: getters return Optional; the ...Or getter keeps 1.21.1 defaults"
+  },
+  "net/minecraft/nbt/CompoundTag.getFloat:(Ljava/lang/String;)F": {
+    "tpl": "{recv}.getFloatOr({0}, 0f)",
+    "conf": 0.97,
+    "why": "26.1: getters return Optional; the ...Or getter keeps 1.21.1 defaults"
+  },
+  "net/minecraft/nbt/CompoundTag.getDouble:(Ljava/lang/String;)D": {
+    "tpl": "{recv}.getDoubleOr({0}, 0d)",
+    "conf": 0.97,
+    "why": "26.1: getters return Optional; the ...Or getter keeps 1.21.1 defaults"
+  },
+  "net/minecraft/nbt/CompoundTag.getString:(Ljava/lang/String;)Ljava/lang/String;": {
+    "tpl": "{recv}.getStringOr({0}, \"\")",
+    "conf": 0.97,
+    "why": "26.1: getters return Optional; the ...Or getter keeps 1.21.1 defaults"
+  },
+  "net/minecraft/nbt/CompoundTag.getBoolean:(Ljava/lang/String;)Z": {
+    "tpl": "{recv}.getBooleanOr({0}, false)",
+    "conf": 0.97,
+    "why": "26.1: getters return Optional; the ...Or getter keeps 1.21.1 defaults"
+  },
+  "net/minecraft/nbt/CompoundTag.getCompound:(Ljava/lang/String;)Lnet/minecraft/nbt/CompoundTag;": {
+    "tpl": "{recv}.getCompoundOrEmpty({0})",
+    "conf": 0.97,
+    "why": "26.1: getters return Optional; the ...Or getter keeps 1.21.1 defaults"
+  },
+  "net/minecraft/nbt/CompoundTag.getList:(Ljava/lang/String;I)Lnet/minecraft/nbt/ListTag;": {
+    "tpl": "{recv}.getListOrEmpty({0})",
+    "conf": 0.9,
+    "why": "26.1: no element-type argument; empty when missing"
+  },
+  "net/minecraft/nbt/CompoundTag.contains:(Ljava/lang/String;I)Z": {
+    "tpl": "{recv}.contains({0})",
+    "conf": 0.85,
+    "why": "26.1: no tag-type argument (type is no longer checked)"
+  },
+  "net/minecraft/nbt/ListTag.getShort:(I)S": {
+    "tpl": "{recv}.getShortOr({0}, (short) 0)",
+    "conf": 0.97,
+    "why": "26.1: getters return Optional; the ...Or getter keeps 1.21.1 defaults"
+  },
+  "net/minecraft/nbt/ListTag.getInt:(I)I": {
+    "tpl": "{recv}.getIntOr({0}, 0)",
+    "conf": 0.97,
+    "why": "26.1: getters return Optional; the ...Or getter keeps 1.21.1 defaults"
+  },
+  "net/minecraft/nbt/ListTag.getFloat:(I)F": {
+    "tpl": "{recv}.getFloatOr({0}, 0f)",
+    "conf": 0.97,
+    "why": "26.1: getters return Optional; the ...Or getter keeps 1.21.1 defaults"
+  },
+  "net/minecraft/nbt/ListTag.getDouble:(I)D": {
+    "tpl": "{recv}.getDoubleOr({0}, 0d)",
+    "conf": 0.97,
+    "why": "26.1: getters return Optional; the ...Or getter keeps 1.21.1 defaults"
+  },
+  "net/minecraft/nbt/ListTag.getString:(I)Ljava/lang/String;": {
+    "tpl": "{recv}.getStringOr({0}, \"\")",
+    "conf": 0.97,
+    "why": "26.1: getters return Optional; the ...Or getter keeps 1.21.1 defaults"
+  },
+  "net/minecraft/nbt/ListTag.getCompound:(I)Lnet/minecraft/nbt/CompoundTag;": {
+    "tpl": "{recv}.getCompoundOrEmpty({0})",
+    "conf": 0.97,
+    "why": "26.1: getters return Optional; the ...Or getter keeps 1.21.1 defaults"
+  },
+  "net/minecraft/nbt/ListTag.getList:(I)Lnet/minecraft/nbt/ListTag;": {
+    "tpl": "{recv}.getListOrEmpty({0})",
+    "conf": 0.97,
+    "why": "26.1: getters return Optional; the ...Or getter keeps 1.21.1 defaults"
+  },
+  "net/minecraft/nbt/CompoundTag.getUUID:(Ljava/lang/String;)Ljava/util/UUID;": {
+    "tpl": "{recv}.read({0}, net.minecraft.core.UUIDUtil.CODEC).orElse(null)",
+    "conf": 0.92,
+    "why": "26.1: UUIDs are codec values (same int-array format); null when missing"
+  },
+  "net/minecraft/nbt/CompoundTag.putUUID:(Ljava/lang/String;Ljava/util/UUID;)V": {
+    "tpl": "{recv}.store({0}, net.minecraft.core.UUIDUtil.CODEC, {1})",
+    "conf": 0.95,
+    "why": "26.1: UUIDs are codec values (same int-array format)"
+  },
+  "net/minecraft/nbt/CompoundTag.hasUUID:(Ljava/lang/String;)Z": {
+    "tpl": "{recv}.read({0}, net.minecraft.core.UUIDUtil.CODEC).isPresent()",
+    "conf": 0.9,
+    "why": "26.1: UUIDs are codec values"
+  },
+  "net/minecraft/nbt/NbtUtils.writeBlockPos:(Lnet/minecraft/core/BlockPos;)Lnet/minecraft/nbt/Tag;": {
+    "tpl": "new net.minecraft.nbt.IntArrayTag(new int[]{{{0}.getX(), {0}.getY(), {0}.getZ()}})",
+    "conf": 0.92,
+    "why": "exactly what 1.21.1 writeBlockPos wrote (argument evaluated 3x)"
+  },
+  "net/minecraft/client/renderer/LevelRenderer.getLightColor:(Lnet/minecraft/world/level/BlockAndTintGetter;Lnet/minecraft/core/BlockPos;)I": {"tpl": "net.minecraft.client.renderer.LevelRenderer.getLightCoords({0}, {1})", "conf": 0.95, "why": "26.1: renamed getLightCoords(BlockAndLightGetter, BlockPos); same packed light (C4 pulley, belt, fan)"},
+  "net/minecraft/client/renderer/LevelRenderer.getLightColor:(Lnet/minecraft/world/level/BlockAndTintGetter;Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/core/BlockPos;)I": {"tpl": "net.minecraft.client.renderer.LevelRenderer.getLightCoords({0}, {2})", "conf": 0.92, "why": "26.1: the state overload needs a BrightnessGetter now; the (level, pos) one gives the same light for non-emissive blocks (C4 pulley)"}
+}

@@ -1,0 +1,50 @@
+{
+  "_doc": "modkit config for creating-minamalism. See tools/modkit/MODKIT.md. Env vars override env_defaults.",
+  "env_defaults": {
+    "MODKIT_MC": "/home/claude/src/mc26",
+    "MODKIT_NEO": "/home/claude/src/neo26/src",
+    "MODKIT_NEO_PATCHES": "/home/claude/src/neo26/ud/patches",
+    "MODKIT_REF": "/home/claude/src/create/Create-mc1.21.1-dev",
+    "MODKIT_FLY": "/home/claude/src/create-fly",
+    "MODKIT_LIBS": "/home/claude/src/createmod-libs"
+  },
+  "namespace": "create",
+  "java_roots": [
+    "src/main/java"
+  ],
+  "resource_roots": [
+    "src/main/resources"
+  ],
+  "lib_sources": [
+    "$MODKIT_MC",
+    "$MODKIT_NEO"
+  ],
+  "optional_lib_sources": [
+    "$MODKIT_LIBS/catnip-neoforge",
+    "$MODKIT_LIBS/ponder-neoforge",
+    "$MODKIT_LIBS/flywheel-neoforge"
+  ],
+  "neo_patches": [
+    "$MODKIT_NEO_PATCHES"
+  ],
+  "base_package": "com.simibubi.create",
+  "target": "26.1",
+  "cache_dir": ".modkit_cache",
+  "ref_java": [
+    "$MODKIT_REF/src/main/java"
+  ],
+  "ref_resources": [
+    "$MODKIT_REF/src/main/resources",
+    "$MODKIT_REF/src/generated/resources"
+  ],
+  "ref_namespace": "create",
+  "old_lib_sources": [
+    "$MODKIT_OLD_MC",
+    "$MODKIT_OLD_NEO"
+  ],
+  "old_neo_patches": [
+    "$MODKIT_OLD_NEO_PATCHES"
+  ],
+  "learned_file": "tools/modkit/modkit_learned.json",
+  "fly_root": "$MODKIT_FLY"
+}
