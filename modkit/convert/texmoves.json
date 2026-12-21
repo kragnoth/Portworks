@@ -1,0 +1,40 @@
+{
+ "built_from": [
+  "neoforge-21.1.172-client-extra-aka-minecraft-resources.jar",
+  "minecraft-patched-26.1.2.130.jar"
+ ],
+ "moves": {
+  "minecraft:block/chain": "minecraft:block/iron_chain",
+  "minecraft:entity/armadillo": "minecraft:entity/armadillo/armadillo",
+  "minecraft:entity/banner_base": "minecraft:entity/banner/banner_base",
+  "minecraft:entity/bat": "minecraft:entity/bat/bat",
+  "minecraft:entity/beacon_beam": "minecraft:entity/beacon/beacon_beam",
+  "minecraft:entity/blaze": "minecraft:entity/blaze/blaze",
+  "minecraft:entity/dolphin": "minecraft:entity/dolphin/dolphin",
+  "minecraft:entity/elytra": "minecraft:entity/equipment/wings/elytra",
+  "minecraft:entity/enchanting_table_book": "minecraft:entity/enchantment/enchanting_table_book",
+  "minecraft:entity/end_gateway_beam": "minecraft:entity/end_portal/end_gateway_beam",
+  "minecraft:entity/end_portal": "minecraft:entity/end_portal/end_portal",
+  "minecraft:entity/endermite": "minecraft:entity/endermite/endermite",
+  "minecraft:entity/experience_orb": "minecraft:entity/experience/experience_orb",
+  "minecraft:entity/fishing_hook": "minecraft:entity/fishing/fishing_hook",
+  "minecraft:entity/guardian": "minecraft:entity/guardian/guardian",
+  "minecraft:entity/guardian_beam": "minecraft:entity/guardian/guardian_beam",
+  "minecraft:entity/guardian_elder": "minecraft:entity/guardian/guardian_elder",
+  "minecraft:entity/lead_knot": "minecraft:entity/lead_knot/lead_knot",
+  "minecraft:entity/llama/decor/trader_llama": "minecraft:entity/equipment/llama_body/trader_llama",
+  "minecraft:entity/minecart": "minecraft:entity/minecart/minecart",
+  "minecraft:entity/phantom": "minecraft:entity/phantom/phantom",
+  "minecraft:entity/phantom_eyes": "minecraft:entity/phantom/phantom_eyes",
+  "minecraft:entity/shield_base": "minecraft:entity/shield/shield_base",
+  "minecraft:entity/shield_base_nopattern": "minecraft:entity/shield/shield_base_nopattern",
+  "minecraft:entity/silverfish": "minecraft:entity/silverfish/silverfish",
+  "minecraft:entity/snow_golem": "minecraft:entity/snow_golem/snow_golem",
+  "minecraft:entity/spider_eyes": "minecraft:entity/spider/spider_eyes",
+  "minecraft:entity/trident": "minecraft:entity/trident/trident",
+  "minecraft:entity/trident_riptide": "minecraft:entity/trident/trident_riptide",
+  "minecraft:entity/wandering_trader": "minecraft:entity/wandering_trader/wandering_trader",
+  "minecraft:entity/witch": "minecraft:entity/witch/witch",
+  "minecraft:environment/sun": "minecraft:environment/celestial/sun"
+ }
+}

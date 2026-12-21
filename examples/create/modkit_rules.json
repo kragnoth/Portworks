@@ -280,7 +280,7 @@
   },
   {
     "id": "nbt_writepos",
-    "regex": "(\\w+)\\.put\\((\\\"[^\\\"]+\\\"), NbtUtils\\.writeBlockPos\\(([^()]+)\\)\\)",
+    "regex": "([\\w.]+)\\.put\\((\\\"[^\\\"]+\\\"), NbtUtils\\.writeBlockPos\\(((?:[^()]|\\([^()]*\\))+)\\)\\)",
     "repl": "\\1.store(\\2, BlockPos.CODEC, \\3)",
     "note": "BlockPos into ValueOutput"
   },
@@ -305,7 +305,7 @@
   {
     "id": "nbt_contains_ternary",
     "regex": "\\b(\\w+)\\.contains\\(\\\"([^\\\"]+)\\\"\\)\\s*\\?\\s*\\1\\.get(\\w+)Or\\(\\\"\\2\\\",\\s*[^()]*?\\)\\s*:\\s*(-?[\\w.]+)",
-    "repl": "\\1.get\\3Or(\\\"\\2\\\", \\4)",
+    "repl": "\\1.get\\3Or(\"\\2\", \\4)",
     "note": "ValueInput: x.contains(k) ? x.getTOr(k, d) : def -> x.getTOr(k, def) (C3)"
   },
   {
@@ -902,5 +902,77 @@
     "regex": "import net\\.minecraft\\.world\\.level\\.BlockAndTintGetter;",
     "repl": "import net.minecraft.client.renderer.block.BlockAndTintGetter;",
     "note": "26.1.2: BlockAndTintGetter moved to the client renderer package (connected texture behaviours)"
+  },
+  {
+    "id": "util_package",
+    "regex": "import net\\.minecraft\\.Util;",
+    "repl": "import net.minecraft.util.Util;",
+    "note": "26.1: net.minecraft.Util moved to net.minecraft.util (C7)"
+  },
+  {
+    "id": "onlyin_drop",
+    "regex": "@OnlyIn\\(Dist\\.(?:CLIENT|DEDICATED_SERVER)\\)\\s*",
+    "repl": "",
+    "note": "26.1: @OnlyIn is gone; client-only code stays in client classes (C7, seen in most jobs)"
+  },
+  {
+    "id": "onlyin_import",
+    "regex": "import net\\.neoforged\\.api\\.distmarker\\.OnlyIn;\\n",
+    "repl": "",
+    "note": "26.1: @OnlyIn is gone (C7)"
+  },
+  {
+    "id": "rail_slope",
+    "regex": "\\.isAscending\\(\\)",
+    "repl": ".isSlope()",
+    "note": "26.1: RailShape.isAscending -> isSlope (mapdb 0.94; C7)"
+  },
+  {
+    "id": "minecart_neo_gone",
+    "regex": "\\.(onMinecartPass|getRailMaxSpeed|getMaxCartSpeedOnRail|getCurrentRailPosition|canUseRail|isActivatorRail|getMinecartType|moveMinecartOnRail|getSlopeAdjustment)\\(",
+    "repl": null,
+    "note": "26.1.2: NeoForge's minecart / rail extension methods are gone (not in mapdb: NeoForge patch members). C7 replacements: onMinecartPass -> EntityTickEvent on cart.getCurrentBlockPosOrRailBelow(); getRailMaxSpeed / getMaxCartSpeedOnRail -> cart.getBehavior().getMaxSpeed(ServerLevel); getCurrentRailPosition -> getCurrentBlockPosOrRailBelow(); isActivatorRail -> is(Blocks.ACTIVATOR_RAIL); getMinecartType -> getType() (EntityType); getPos / getPosOffs -> OldMinecartBehavior"
+  },
+  {
+    "id": "bush_block",
+    "regex": "\\bBushBlock\\b",
+    "repl": "VegetationBlock",
+    "note": "26.1: BushBlock -> VegetationBlock (C8 harvester)"
+  },
+  {
+    "id": "unbreakable_unit",
+    "regex": "new Unbreakable\\([^)]*\\)",
+    "repl": "Unit.INSTANCE",
+    "note": "26.1: DataComponents.UNBREAKABLE is a Unit (import net.minecraft.util.Unit; C8 plough)"
+  },
+  {
+    "id": "block_particle_setpos",
+    "regex": "(new BlockParticleOption\\([^;]*?\\))\\.setPos\\([^)]*\\)",
+    "repl": "\\1",
+    "note": "26.1: BlockParticleOption.setPos is gone (C11 sticker)"
+  },
+  {
+    "id": "allsounds_play",
+    "regex": "AllSoundEvents\\.\\w+\\.play(At)?\\(",
+    "repl": null,
+    "note": "Create port: AllSoundEvents entries are DeferredHolder<SoundEvent>, no play(): level.playSound(null, pos, AllSoundEvents.X.get(), SoundSource.BLOCKS, volume, pitch); client-only sounds: level.playLocalSound(pos, X.get(), BLOCKS, volume, pitch, false) (C11)"
+  },
+  {
+    "id": "nbt_contains_ternary_or",
+    "regex": "(\\w+)\\.contains\\((\"[^\"]+\")\\)\\s*\\?\\s*\\1\\.get(Int|Double|Float|Long|Boolean)\\(\\2\\)\\s*:\\s*([^;]+);",
+    "repl": "\\1.get\\3Or(\\2, \\4);",
+    "note": "26.1: CompoundTag / ValueInput getters return Optional or take a default: tag.contains(k) ? tag.getX(k) : d -> tag.getXOr(k, d) (C6 gantry)"
+  },
+  {
+    "id": "nbt_string_assign_or",
+    "regex": "= (\\w+)\\.getString\\((\"[^\"]+\")\\);",
+    "repl": "= \\1.getStringOr(\\2, \"\");",
+    "note": "26.1: CompoundTag / ValueInput getString returns Optional<String>: assignment -> getStringOr(k, \"\") (C5 elevator contact)"
+  },
+  {
+    "id": "kinetic_is_noisy_flag",
+    "regex": "protected boolean isNoisy\\(\\)",
+    "repl": null,
+    "note": "Create port: KineticBlockEntity has no isNoisy() sound hook; drop the override (C6 gantry shaft)"
   }
 ]

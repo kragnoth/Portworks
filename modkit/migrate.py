@@ -529,7 +529,7 @@ def apply_edits(edits, out_dir):
                 _, old, new, ln = e
                 l2 = re.sub(r'\b%s\s*\(' % re.escape(old), new + '(', lines[ln - 1], count=1)
                 if l2 != lines[ln - 1]: lines[ln - 1] = l2; n += 1
-            elif e[0] == 'class' and (e[2][2].startswith('moved') or (e[2][2].startswith('learned x') and (int(e[2][2].split('x')[1]) >= 2 or simple(e[1]) == simple(e[2][1])))):
+            elif e[0] == 'class' and (e[2][2].startswith('moved') or (e[2][2].startswith(('mapdb moved', 'mapdb renamed')) and e[2][0] >= 90) or (e[2][2].startswith('learned x') and (int(e[2][2].split('x')[1]) >= 2 or simple(e[1]) == simple(e[2][1])))):
                 old, new = e[1], e[2][1]
                 so, sn = simple(old), simple(new)
                 body = '\n'.join(lines)

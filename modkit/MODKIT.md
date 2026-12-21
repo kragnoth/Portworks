@@ -51,7 +51,8 @@ Run from anywhere under the project (modkit.json is found upward) or `--cfg path
 | `addon-gap SRC` | Create addons: every Create / Catnip / Flywheel / Ponder / Registrate class the addon's source imports that the port lacks, grouped by Create system (`MISSING` = not ported yet; `NEVER` = no counterpart by design, with what to use instead). Catnip / Ponder classes count as available (real libraries since 6.12.0; `tools/port_imports.py` maps their imports). Run it before porting an addon; see `docs/ADDON_GUIDE.md`. |
 | `needs Class.. [--grep] [--top N]` | stored per-class API-change data (`portdata/*.jsonl.gz`, built by `convert/usage.py REFS SRC OUT --summary MD --ported DIR`): changed members/classes a class of an indexed mod (Create 1.21.1) uses, with lines and replacements. |
 | `draft Class.. [--out DIR] [--report]` | extract the stored `convert` draft of an unported class (`portdata/*-drafts.tar.gz`). Applies today's xform rules (`--no-xform` to skip). |
-| `resfix RESOURCES [--dry]` | 26.1 resource fixes in place: recipe ingredient objects -> strings / `"#tag"`, item definitions (`assets/<ns>/items/*.json`) for item models that lack one. |
+| `resfix RESOURCES [--dry]` | 26.1 resource fixes in place: recipe ingredient objects -> strings / `"#tag"`, item definitions (`assets/<ns>/items/*.json`) for item models that lack one, moved vanilla texture paths, loot modifier index removed, fluid_container bucket models. |
+| `xfer TREE --cp CP --helper PKG.Slots` | legacy IItemHandler / IFluidHandler / IEnergyStorage code -> transfer API in place (types, capability keys, then the calls javac reports -> `Slots.*`); lists handler implementations to write natively. |
 | `oldcp PROJECT --out cp.txt [--java-home J]` | compile classpath of a Gradle/ModDevGradle project (runs `createMinecraftArtifacts` first) for `convert --cp` / `errcount --cp`. |
 | `add-import FILE FQN.. [--dry]` | inserts imports at their sorted place in the matching group (java / org / com / rest) and moves nothing else; for hand edits to shared files (registries, `Create`, `AllPackets`), where `tidy-imports` would churn. |
 | `tidy-imports FILE.. [--dry]` | after hand edits: drops duplicate and unused imports (javadoc `{@link}` counts as a use) and groups them static / java / org / com / rest, sorted. Doesn't add missing ones. Run it on the task's own files, not on shared registries (import churn there makes parallel merges conflict). |
@@ -148,14 +149,36 @@ python3 tools/modkit/modkit.py convert <old src/main/java> --out /tmp/ported --c
    concrete getSerializer/getType, placementInfo / recipeBookCategory / showNotification / group, methods no longer on
    Recipe lose @Override), anonymous `RecipeSerializer` -> record, `SimpleJsonResourceReloadListener` (codec +
    FileToIdConverter), JEI 19 -> 29 (only in files importing JEI's RecipeType), BlockBehaviour `updateShape` /
-   `neighborChanged` override headers. `convert/templates.json`: expression
+   `neighborChanged` override headers; from the Tarbound port (M1): Catnip / Ponder / Flywheel package moves
+   (`libmoves_26_1`, table `convert/libmoves.json`), screen input events / modifier keys / 2D pose
+   (`screen_input_26_1`), `DeferredRegister.register(id, () -> new X(new Item.Properties()))` -> `registerItem` /
+   `registerBlock` (`registration_ids_26_1`), Jade data + component providers split (`jade_split_26_1`), BlockEntity
+   `saveAdditional` / `loadAdditional` / `removeComponentsFromTag` -> ValueOutput / ValueInput with the plain put/get
+   calls (`be_save_26_1`), `appendHoverText` List -> Consumer (`tooltip_26_1`), Ponder tag icon note (`ponder_26_1`).
+   `convert/templates.json`: expression
    templates for exact old members with no 1:1 replacement (`Ingredient.getItems()` -> `items()...toArray`).
 4. The `modkit_rules.json` / built-in xform rules run on the result, on code only (`// PORT` notes are kept apart and
    dropped where a rule fixed the line; `--no-xform` to skip). `xform` outside this repo now loads these shared rules.
 
 Resources: `modkit resfix <src/main/resources>` (recipe ingredients -> strings / `"#tag"`, missing
-`assets/<ns>/items/<name>.json` item definitions). Shared helpers for redesigns: `tools/modkit/shims/` (ItemKinds:
-ArmorItem/TieredItem/Tiers -> data components).
+`assets/<ns>/items/<name>.json` item definitions, vanilla textures that moved folder (`convert/texmoves.json`, e.g.
+`entity/enchanting_table_book` -> `entity/enchantment/...`), the obsolete `global_loot_modifiers.json` index removed,
+`neoforge:fluid_container` bucket models -> bucket + fluid mask layer with a tint to set). Shared helpers for redesigns:
+`tools/modkit/shims/` (ItemKinds: ArmorItem/TieredItem/Tiers -> data components; Slots / OnCommit / Virtual:
+transfer API).
+
+Legacy item / fluid / energy handlers: `modkit xfer <tree> --cp @new_cp.txt --helper <pkg>.Slots` (after `convert`,
+with `shims/Slots.java` copied to that package). Pass 1 retypes `IItemHandler` / `IFluidHandler` / `IEnergyStorage` to
+`ResourceHandler<ItemResource>` / `ResourceHandler<FluidResource>` / `EnergyHandler`, `FluidAction` to the simulate
+flag and the capability keys (`Capabilities.Item / Fluid / Energy`); pass 2 compiles and rewrites exactly the calls
+javac reports into `Slots.*` (one nested transaction each, committed unless simulating). It lists every class that
+implements a legacy handler, anonymous or `ItemStackHandler` / `FluidTank` subclass: write those natively
+(`ItemStacksResourceHandler`, `FluidStacksResourceHandler`, `SimpleEnergyHandler`, or a `SnapshotJournal` that applies
+its change on commit, as the OnCommit / Virtual shims and AE2's 26.1 branch do). Idempotent: run it again after fixes.
+
+Rebuilding the library tables after a library or Minecraft update:
+`python3 tools/modkit/convert/libmoves.py build tools/modkit/convert/libmoves.json --old <1.21.1 Ponder/Flywheel jars> --new <26.1 Catnip/Ponder/Flywheel jars>`;
+`texmoves.json` comes from `libmoves.build_textures(<1.21.1 client-extra jar>, <26.1 patched MC jar>)`.
 
 Output: the converted tree + `PORT_REPORT.md` (flags by confidence, then every applied member edit). In the code,
 `// PORT? 0.72 old -> candidate [why]` = left for the LLM; `// PORT~ 0.81 applied rename: a -> b (check)` = applied
@@ -169,6 +192,8 @@ Results (tool only, javac errors against 26.1.2): Hallmarked 456 -> 172 (84 file
 files, 5 s; finished by hand to a clean build in one session, see its `docs/PORT_26.1.2.md`). Earlier Hallmarked run: 456 -> 196 (xform rules alone: 231;
 convert alone: 219), 291 flagged lines, 0 wrong edits found in the audit of the 101 member edits. What is left is
 redesign (TieredItem/ArmorItem -> components, VillagerTradesEvent, GuiGraphics, NBT -> ValueIO overrides).
+Tarbound (160 files, against the Slagworks classpath): 765 -> 572 with the M1 fixers (was 765 with the tools before
+them); `xfer` then rewrites 128 handler calls and names the 11 handler classes to write natively.
 
 ## migrate scoring (0-100)
 mapdb candidates score conf x 100 (see the mapdb section).

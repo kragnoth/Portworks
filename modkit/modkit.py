@@ -1386,7 +1386,9 @@ def cmd_mapdb_build(a):
 def cmd_resfix(a):
     """1.21.1 -> 26.1.2 resource fixes in place: recipe ingredients become strings / "#tag", sized fluid tag
     ingredients get the {"ingredient", "amount"} form, renamed tags / items (c:slimeballs, minecraft:chain), loot tables that drop minecraft:air lose that pool, and every item model without an item
-    definition gets assets/<ns>/items/<name>.json (26.1 needs one per item)."""
+    definition gets assets/<ns>/items/<name>.json (26.1 needs one per item). Assets: vanilla texture paths that moved
+    (convert/texmoves.json); data/neoforge/loot_modifiers/global_loot_modifiers.json removed (26.1 loads each file);
+    neoforge:fluid_container bucket models -> bucket + fluid mask layer with a tint to set."""
     root = os.path.abspath(a.resources)
     changed = made = 0
     data = os.path.join(root, 'data')
@@ -1455,7 +1457,50 @@ def cmd_resfix(a):
                 if not a.dry:
                     os.makedirs(os.path.dirname(dest), exist_ok=True)
                     json.dump({'model': {'type': 'minecraft:model', 'model': f'{ns}:item/{rel}'}}, open(dest, 'w'), indent=2)
-    print(f'{"would change" if a.dry else "changed"} {changed} data files (recipes, renamed tags, air loot), {"would add" if a.dry else "added"} {made} item definitions')
+    # vanilla textures that moved folder in 26.1 (convert/texmoves.json, from the jars: libmoves.build_textures)
+    tm = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'convert', 'texmoves.json')
+    tex = json.load(open(tm))['moves'] if os.path.exists(tm) else {}
+    texfix = 0
+    for ns in (os.listdir(assets) if os.path.isdir(assets) else []):
+        for dp, _, fs in os.walk(os.path.join(assets, ns)):
+            for fn in fs:
+                if not fn.endswith('.json'): continue
+                p = os.path.join(dp, fn)
+                t = open(p, encoding='utf8').read()
+                n = re.sub(r'"(minecraft:[a-z0-9_/]+)"', lambda m: '"' + tex.get(m.group(1), m.group(1)) + '"', t)
+                if n != t:
+                    texfix += 1
+                    if not a.dry: open(p, 'w', encoding='utf8').write(n)
+    # NeoForge 26.1 loads every file in data/*/loot_modifiers/ as a modifier: the old index file fails to parse
+    for dp, _, fs in os.walk(data):
+        if 'global_loot_modifiers.json' in fs and dp.replace(os.sep, '/').endswith('neoforge/loot_modifiers'):
+            print('  removed', os.path.relpath(os.path.join(dp, 'global_loot_modifiers.json'), root), '(26.1 loads loot_modifiers/*.json directly)')
+            changed += 1
+            if not a.dry: os.remove(os.path.join(dp, 'global_loot_modifiers.json'))
+    # the neoforge:fluid_container bucket model loader is gone: a plain bucket with the fluid mask layer, tinted by the
+    # item definition (the tint is a placeholder blue: set the fluid's colour)
+    for ns in (os.listdir(assets) if os.path.isdir(assets) else []):
+        mdir = os.path.join(assets, ns, 'models', 'item')
+        for dp, _, fs in (os.walk(mdir) if os.path.isdir(mdir) else []):
+            for fn in fs:
+                p = os.path.join(dp, fn)
+                if not fn.endswith('.json'): continue
+                try: j = json.load(open(p, encoding='utf8'))
+                except Exception: continue
+                if j.get('loader') != 'neoforge:fluid_container': continue
+                rel = os.path.relpath(p, mdir)[:-5].replace(os.sep, '/')
+                print(f'  {ns}:item/{rel}: fluid_container -> bucket + mask layer, tint placeholder 0xFF3F76E4 in items/{rel}.json (set the fluid colour)')
+                changed += 1
+                if not a.dry:
+                    json.dump({'parent': 'minecraft:item/generated', 'textures': {'layer0': 'minecraft:item/bucket', 'layer1': 'neoforge:item/mask/bucket_fluid'}},
+                              open(p, 'w', encoding='utf8'), indent=2)
+                    dest = os.path.join(assets, ns, 'items', rel + '.json')
+                    os.makedirs(os.path.dirname(dest), exist_ok=True)
+                    json.dump({'model': {'type': 'minecraft:model', 'model': f'{ns}:item/{rel}',
+                                         'tints': [{'type': 'minecraft:constant', 'value': -1}, {'type': 'minecraft:constant', 'value': -12618012}]}},
+                              open(dest, 'w', encoding='utf8'), indent=2)
+    print(f'{"would change" if a.dry else "changed"} {changed} data files (recipes, renamed tags, air loot, loot modifier index, bucket models), '
+          f'{"would add" if a.dry else "added"} {made} item definitions, {texfix} asset files with moved vanilla textures')
 
 
 def cmd_addon_gap(a):
@@ -1725,6 +1770,17 @@ def cmd_errcount(a):
     if a.log: open(a.log, 'w').write(log)
 
 
+def cmd_xfer(a):
+    """Legacy IItemHandler / IFluidHandler / IEnergyStorage code -> transfer API (types, then the calls javac reports)."""
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'convert'))
+    import xfer
+    cp = open(a.cp[1:]).read().strip() if a.cp.startswith('@') else a.cp
+    typed = xfer.types_pass(a.src, a.helper)
+    print(f'types: {len(typed)} files')
+    n, nf = xfer.calls_pass(a.src, cp, a.helper, a.javac or _javac25())
+    print(f'calls: {n} rewritten in {nf} files (helper {a.helper}; copy tools/modkit/shims/Slots.java there first)')
+
+
 def cmd_api(a):
     """Compact member list of a Minecraft / NeoForge / project type (instead of opening a 3000-line source file)."""
     c = Cfg(a.cfg); idx = c.index()
@@ -1979,6 +2035,7 @@ def main():
     p = sp.add_parser('oldcp', parents=[com], help='compile classpath of a Gradle project (for convert --cp)'); p.add_argument('project'); p.add_argument('--out', required=True); p.add_argument('--java-home'); p.add_argument('--skip-artifacts', action='store_true'); p.set_defaults(f=cmd_oldcp)
     p = sp.add_parser('add-import', parents=[com], help='insert imports at their sorted place, nothing else moves'); p.add_argument('file'); p.add_argument('names', nargs='+'); p.add_argument('--dry', action='store_true'); p.set_defaults(f=cmd_add_import)
     p = sp.add_parser('tidy-imports', parents=[com], help='dedupe / drop unused / group imports of edited files'); p.add_argument('files', nargs='+'); p.add_argument('--dry', action='store_true'); p.set_defaults(f=cmd_tidy_imports)
+    p = sp.add_parser('xfer', parents=[com], help='legacy item/fluid/energy handlers -> transfer API, in place (types, then reported calls)'); p.add_argument('src'); p.add_argument('--cp', required=True); p.add_argument('--helper', required=True, help='fully qualified Slots shim class, e.g. com.example.mod.util.Slots'); p.add_argument('--javac'); p.set_defaults(f=cmd_xfer)
     p = sp.add_parser('errcount', parents=[com], help='javac a tree against a classpath: error count + kinds'); p.add_argument('src'); p.add_argument('--cp', required=True); p.add_argument('--top', type=int, default=15); p.add_argument('--javac'); p.add_argument('--log'); p.add_argument('--by-file', action='store_true', help='error count per file'); p.set_defaults(f=cmd_errcount)
     p = sp.add_parser('convert', parents=[com], help='old-version source tree -> converted temp tree + PORT_REPORT.md'); p.add_argument('src'); p.add_argument('--out', required=True); p.add_argument('--cp', required=True, help='old compile classpath (string or @file)'); p.add_argument('--min', type=float, default=0.75); p.add_argument('--no-xform', action='store_true'); p.add_argument('--java'); p.add_argument('--force', action='store_true'); p.set_defaults(f=cmd_convert)
     p = sp.add_parser('map', parents=[com], help='what replaced an old API member (permanent mapdb)'); p.add_argument('queries', nargs='+'); p.add_argument('--top', type=int, default=3); p.add_argument('--min', type=float, default=0.0); p.add_argument('--limit', type=int, default=6); p.set_defaults(f=cmd_map)

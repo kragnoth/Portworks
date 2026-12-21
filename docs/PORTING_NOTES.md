@@ -82,6 +82,11 @@ Mechanical renames are automated: `modkit xform <CreateFile.java> --out /tmp/x` 
   `FluidUtil.interactWithFluidHandler`; port helpers `foundation/item/ItemHelper` (`extract` with
   `ExtractionCountMode`, `insertItemStacked`, `fromItemEntity`), `foundation/fluid/SmartFluidTank`, `FluidHelper`,
   `foundation/blockEntity/behaviour/inventory/InvManipulationBehaviour`.
+- Porting slot-by-slot code from `IItemHandler` (Tarbound, M1 in Slagworks): `modkit xfer` retypes it and rewrites
+  the calls into the `Slots` shim (one nested transaction per call). Handlers over things that aren't slots (a pool, a
+  battery field, a slot that feeds a machine) must not change anything until the outer transaction commits: journal
+  the pending change and apply it in `onRootCommit` (`OnCommit` / `Virtual` shims; AE2's 26.1 branch does the same
+  with `InternalInventoryResourceHandler extends SnapshotJournal`). Menus: `ResourceHandlerSlot(handler, handler::set, i, x, y)`.
 
 ## Players and entities
 
@@ -97,6 +102,16 @@ Mechanical renames are automated: `modkit xform <CreateFile.java> --out /tmp/x` 
   extension when a member seems missing).
 
 ## Client timing
+
+- **Register client things at mod construction, not in `FMLClientSetupEvent`.** NeoForge 26.1 loads client configs
+  right after construction and gathers picture-in-picture GUI renderers (`RegisterPictureInPictureRenderersEvent`) when
+  the game renderer is built, both before client setup. Ponder 1.0.52+mc26.1.2 registers both in client setup: its
+  config never loads (any scene crashes: "Config value 'editingMode' accessed too early") and its scene renderer is
+  never used (scenes open blank). Catnip 1.0.52's config loader also can't fill an empty config (`ConfigValue.set`
+  first asserts a value). Workarounds: Slagworks `tarbound/compat/ponder/PonderCompat`, creating-minamalism
+  `infrastructure/ponder/PonderClientConfigFix`; remove them when Ponder fixes it.
+- `FMLLoadCompleteEvent` still runs before data components are bound: no `new ItemStack(..)` there (Ponder tag
+  `.item(...)` icons crash; use `.icon(texture)`).
 
 - **Recipes are parsed before item / fluid components are bound** on the first data load of a game session (a cold
   start; always on a dedicated server). Decoding a real `ItemStack` / `FluidStack` in a recipe codec fails there
@@ -133,6 +148,20 @@ Mechanical renames are automated: `modkit xform <CreateFile.java> --out /tmp/x` 
 - Block atlas: every `assets/<ns>/textures/block/**` texture is in it (vanilla `blocks` atlas = `directory` source
   `block`), so extra sheets (`_connected`, `_scroll`) need no atlas JSON.
 - Model JSON `"render_type": "minecraft:cutout"` for see-through models (funnels, chutes, windows).
+
+## Mod compat seen in M1 (Tarbound)
+
+- Jade (1.21.6+): a data provider (`IServerDataProvider`) may not also be the component provider; split them with the
+  same uid (Jade's own `FurnaceProvider` + `FurnaceProvider.Client`). `jade_split_26_1` does it.
+- World overlays that show through walls: a copy of vanilla's line pipeline with
+  `DepthStencilState(CompareOp.ALWAYS_PASS, false)`, registered in `RegisterRenderPipelinesEvent`, drawn from
+  `SubmitCustomGeometryEvent` with `ShapeRenderer.renderShape` (`tarbound/client/LinesThroughWalls`).
+- See-through items: there is no buffer source to wrap any more; wrap the `SubmitNodeCollector` and resubmit
+  `submitItem` quads on `Sheets.translucentItemSheet()` / `translucentBlockItemSheet()` with scaled alpha
+  (`tarbound/client/FadedItems`).
+- Resource paths that changed: vanilla textures moved into folders (`entity/enchanting_table_book` ->
+  `entity/enchantment/...`; table in `tools/modkit/convert/texmoves.json`), `global_loot_modifiers.json` is gone
+  (every file in `loot_modifiers/` loads), the `neoforge:fluid_container` model loader is gone. `resfix` handles all three.
 
 ## Recipes and JEI
 
